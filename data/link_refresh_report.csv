@@ -84,9 +84,7 @@ best_hospitals:newsweek,UCHealth University of Colorado Hospital,youtube,https:/
 best_hospitals:newsweek,University Hospitals Cleveland Medical Center,linkedin,,https://www.linkedin.com/company/university-hospitals,official homepage
 best_hospitals:newsweek,University Hospitals Cleveland Medical Center,tiktok,https://www.tiktok.com/@UHhospitals,https://www.tiktok.com/@universityhospitals,official homepage
 best_hospitals:newsweek,Scripps Memorial Hospital La Jolla,linkedin,,https://www.linkedin.com/company/scripps-health,official homepage
-best_hospitals:newsweek,Baylor St. Luke's Medical Center,linkedin,,https://www.linkedin.com/company/commonspirithealth,official homepage
 best_hospitals:newsweek,Baylor St. Luke's Medical Center,website,https://www.stlukeshealth.org/,http://www.chistlukeshealth.org/,old site moved - replaced with Wikidata official site
-best_hospitals:newsweek,Baylor St. Luke's Medical Center,youtube,https://www.youtube.com/@StLukesHealthTX,https://www.youtube.com/@commonspirit,official homepage
 best_hospitals:newsweek,Baylor St. Luke's Medical Center,FLAG,,,redirects off-site to https://www.commonspirit.org/stlukes-health-texas
 best_colleges,Princeton University,facebook,https://www.facebook.com/Princeton,https://www.facebook.com/princetonu,Wikidata
 best_colleges,Princeton University,linkedin,,https://www.linkedin.com/company/princeton-university,Wikidata
@@ -129,8 +127,7 @@ best_colleges,"University of California, Los Angeles",linkedin,,https://www.link
 best_colleges,"University of California, Los Angeles",youtube,https://www.youtube.com/ucla,https://www.youtube.com/channel/UCPpw6jRIL1B9nU0k7-GujOQ,Wikidata
 best_colleges,Vanderbilt University,linkedin,,https://www.linkedin.com/company/vanderbilt-university,Wikidata
 best_colleges,Vanderbilt University,youtube,https://www.youtube.com/vanderbiltuniversity,https://www.youtube.com/channel/UCtnWlJ_4k2E90luVGfeArdg,Wikidata
-best_colleges,Carnegie Mellon University,linkedin,,https://www.linkedin.com/company/carnegie-mellon-university,Wikidata
-best_colleges,Carnegie Mellon University,youtube,https://www.youtube.com/carnegiemellonu,https://www.youtube.com/channel/UCf-COwmdNelXvbj-KaMCuLw,Wikidata
+best_colleges,Carnegie Mellon University,linkedin,,https://www.linkedin.com/company/carnegie-mellon-university,official homepage
 best_colleges,University of Michigan-Ann Arbor,linkedin,,https://www.linkedin.com/company/university-of-michigan,Wikidata
 best_colleges,University of Michigan-Ann Arbor,tiktok,https://www.tiktok.com/@UMich,https://www.tiktok.com/@uofmichigan,Wikidata
 best_colleges,University of Michigan-Ann Arbor,youtube,https://www.youtube.com/um,https://www.youtube.com/channel/UC9JPJoeQo9ohpzZUzEsU6Og,Wikidata
@@ -149,6 +146,7 @@ best_colleges,Georgetown University,linkedin,,https://www.linkedin.com/company/g
 best_colleges,Georgetown University,tiktok,https://www.tiktok.com/@Georgetown,https://www.tiktok.com/@georgetownu,Wikidata
 best_colleges,Georgetown University,youtube,https://www.youtube.com/georgetownuniversity,https://www.youtube.com/channel/UCygrcaKJfmvZAoiBIWGbdHQ,Wikidata
 best_colleges,University of North Carolina at Chapel Hill,linkedin,,https://www.linkedin.com/company/university-of-north-carolina-at-chapel-hill,Wikidata
+best_colleges,University of North Carolina at Chapel Hill,tiktok,https://www.tiktok.com/@UNC,https://www.tiktok.com/@uncchapelhill,official homepage
 best_colleges,University of North Carolina at Chapel Hill,youtube,https://www.youtube.com/uncchapelhill,https://www.youtube.com/channel/UCP36jc1waljKyZ43tNCq29g,Wikidata
 best_colleges,University of Virginia,linkedin,,https://www.linkedin.com/company/university-of-virginia,Wikidata
 best_colleges,University of Virginia,youtube,https://www.youtube.com/uva,https://www.youtube.com/channel/UCZBPr0phbzka_f5I-bbh69A,Wikidata
@@ -175,7 +173,6 @@ best_colleges,Tufts University,linkedin,,https://www.linkedin.com/company/tufts-
 best_colleges,Tufts University,youtube,https://www.youtube.com/tuftsuniversity,https://www.youtube.com/channel/UCPXt4ihRwQL9kUm4psLk9zA,Wikidata
 best_colleges,University of Illinois Urbana-Champaign,facebook,https://www.facebook.com/illinois1867,https://www.facebook.com/illinois.edu,Wikidata
 best_colleges,University of Illinois Urbana-Champaign,linkedin,,https://www.linkedin.com/company/university-of-illinois-urbana-champaign,Wikidata
-best_colleges,University of Illinois Urbana-Champaign,tiktok,https://www.tiktok.com/@illinois1867,https://www.tiktok.com/@uofillinois,official homepage
 best_colleges,University of Illinois Urbana-Champaign,twitter,https://x.com/illinois1867,https://x.com/Illinois_Alma,Wikidata
 best_colleges,University of Illinois Urbana-Champaign,wikipedia,https://en.wikipedia.org/wiki/University_of_Illinois_Urbana%E2%80%93Champaign,https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign,wikipedia page renamed/redirected
 best_colleges,University of Illinois Urbana-Champaign,youtube,https://www.youtube.com/universityofillinois,https://www.youtube.com/channel/UCzq2rnoZ4iC-30wYZkqRrGw,Wikidata
@@ -225,6 +222,7 @@ best_colleges,Virginia Tech,youtube,https://www.youtube.com/virginiatech,https:/
 best_colleges,Wake Forest University,facebook,https://www.facebook.com/wakeforest,https://www.facebook.com/wfuniversity,Wikidata
 best_colleges,Wake Forest University,instagram,https://www.instagram.com/wakeforest,https://www.instagram.com/wfuniversity,Wikidata
 best_colleges,William & Mary,instagram,https://www.instagram.com/williamandmary,https://www.instagram.com/william_and_mary,Wikidata
+best_colleges,"University of California, Merced",linkedin,,https://www.linkedin.com/school/university-of-california-merced,official homepage
 best_colleges,George Washington University,tiktok,https://www.tiktok.com/@GWtweets,https://www.tiktok.com/@gwuniversity,official homepage
 best_colleges,George Washington University,youtube,https://www.youtube.com/georgewashingtonu,https://www.youtube.com/channel/UC8absdHxA0-T9drYdrZUG0Q,Wikidata
 best_colleges,The Pennsylvania State University--University Park,linkedin,,https://www.linkedin.com/school/penn-state-university,official homepage
@@ -297,8 +295,7 @@ best_colleges,Baylor University,youtube,https://www.youtube.com/bayloruniversity
 best_colleges,Howard University,facebook,https://www.facebook.com/howarduniversity,https://www.facebook.com/HowardU,Wikidata
 best_colleges,Howard University,linkedin,,https://www.linkedin.com/company/howard-university,Wikidata
 best_colleges,Howard University,youtube,https://www.youtube.com/howarduniversity,https://www.youtube.com/channel/UCw9hn34Xf3dytFbwPvoShLg,Wikidata
-best_colleges,Marquette University,linkedin,,https://www.linkedin.com/company/marquetteu,Wikidata
-best_colleges,Marquette University,youtube,https://www.youtube.com/marquetteu,https://www.youtube.com/channel/UCLLx3pX4MYMQ97BrMAUV6Vw,Wikidata
+best_colleges,Marquette University,linkedin,,https://www.linkedin.com/company/7160,official homepage
 best_colleges,Rochester Institute of Technology,facebook,https://www.facebook.com/RIT,https://www.facebook.com/RITtigers,Wikidata
 best_colleges,Rochester Institute of Technology,linkedin,,https://www.linkedin.com/company/rochester-institute-of-technology,Wikidata
 best_colleges,Rochester Institute of Technology,youtube,https://www.youtube.com/rit,https://www.youtube.com/channel/UCvsAa96EzubF7zNHJEzvG2g,Wikidata
@@ -321,50 +318,39 @@ best_colleges,Texas Christian University,facebook,https://www.facebook.com/Texas
 best_colleges,Texas Christian University,linkedin,,https://www.linkedin.com/school/texas-christian-university,official homepage
 best_colleges,Texas Christian University,tiktok,https://www.tiktok.com/@TCU,https://www.tiktok.com/@texaschristianuniversity,Wikidata
 best_colleges,Texas Christian University,youtube,https://www.youtube.com/tcu,https://www.youtube.com/channel/UC0QEye1yvqPJcH6hlf73ZcQ,Wikidata
-premier_league,Manchester City,linkedin,,https://www.linkedin.com/company/manchester-city-football-club,Wikidata
-premier_league,Manchester City,youtube,https://www.youtube.com/mancity,https://www.youtube.com/channel/UCkzCjdRMrW2vXLx8mvPVLdQ,Wikidata
 premier_league,Arsenal,linkedin,,https://www.linkedin.com/company/1967036,Wikidata
 premier_league,Arsenal,twitch,,https://www.twitch.tv/arsenalofficial,official homepage
 premier_league,Arsenal,youtube,https://www.youtube.com/arsenal,https://www.youtube.com/channel/UCpryVRk_VDudG8SHXgWcG0w,Wikidata
+premier_league,Manchester City,linkedin,,https://www.linkedin.com/company/manchester-city-football-club,Wikidata
+premier_league,Manchester City,youtube,https://www.youtube.com/mancity,https://www.youtube.com/channel/UCkzCjdRMrW2vXLx8mvPVLdQ,Wikidata
 premier_league,Brighton & Hove Albion,youtube,https://www.youtube.com/@OfficialBHAFC,https://www.youtube.com/channel/UCf-cpC9WAdOsas19JHipukA,Wikidata
-premier_league,Chelsea,linkedin,,https://www.linkedin.com/company/chelsea-football-club,Wikidata
-premier_league,Chelsea,youtube,https://www.youtube.com/chelseafc,https://www.youtube.com/channel/UCU2PacFf99vhb3hNiYDmxww,Wikidata
 premier_league,Liverpool,linkedin,,https://www.linkedin.com/company/liverpool-football-club,Wikidata
 premier_league,Liverpool,tiktok,https://www.tiktok.com/@LFC,https://www.tiktok.com/@liverpoolfc,Wikidata
 premier_league,Liverpool,youtube,https://www.youtube.com/liverpoolfc,https://www.youtube.com/channel/UC9LQwHZoucFT94I2h6JOcjw,Wikidata
+premier_league,Bournemouth,twitch,,https://www.twitch.tv/new886today,official homepage
+premier_league,Bournemouth,website,,http://www.bfc-poppies.co.uk/,filled from Wikidata
 premier_league,Brentford,facebook,https://www.facebook.com/brentfordfc,https://www.facebook.com/brentfordfootballclub1889,Wikidata
 premier_league,Brentford,linkedin,,https://www.linkedin.com/company/brentford-football-club,Wikidata
 premier_league,Brentford,youtube,https://www.youtube.com/brentfordfc,https://www.youtube.com/channel/UCAalMUm3LIf504ItA3rqfug,Wikidata
-premier_league,Bournemouth,twitch,,https://www.twitch.tv/new886today,official homepage
-premier_league,Bournemouth,website,,http://www.bfc-poppies.co.uk/,filled from Wikidata
-premier_league,Tottenham Hotspur,linkedin,,https://www.linkedin.com/company/tottenham-hotspur-ltd,Wikidata
-premier_league,Tottenham Hotspur,twitch,,https://www.twitch.tv/tottenhamhotspur,Wikidata
-premier_league,Tottenham Hotspur,youtube,https://www.youtube.com/tottenham,https://www.youtube.com/channel/UCEg25rdRZXg32iwai6N6l0w,Wikidata
-premier_league,Aston Villa,facebook,https://www.facebook.com/avfcofficial,https://www.facebook.com/astonvilla,Wikidata
-premier_league,Aston Villa,instagram,https://www.instagram.com/avfcofficial,https://www.instagram.com/astonvilla,Wikidata
-premier_league,Aston Villa,linkedin,,https://www.linkedin.com/company/aston-villa-football-club,Wikidata
-premier_league,Aston Villa,tiktok,https://www.tiktok.com/@AVFCOfficial,https://www.tiktok.com/@astonvilla,Wikidata
-premier_league,Aston Villa,youtube,https://www.youtube.com/avfcofficial,https://www.youtube.com/channel/UCICNP0mvtr0prFwGUQIABfQ,Wikidata
-premier_league,Hull City,website,,https://www.wearehullcity.co.uk/,filled from Wikidata
-premier_league,Hull City,wikipedia,https://en.wikipedia.org/wiki/Hull_City_F.C.,https://en.wikipedia.org/wiki/Hull_City_A.F.C.,wikipedia page renamed/redirected
 premier_league,Leeds United,tiktok,https://www.tiktok.com/@LUFC,https://www.tiktok.com/@leedsunited,Wikidata
 premier_league,Leeds United,youtube,https://www.youtube.com/leedsunited,https://www.youtube.com/channel/UCyQcJHDN4uYfPa1DHzKVSnw,Wikidata
-premier_league,Newcastle United,youtube,https://www.youtube.com/nufc,https://www.youtube.com/channel/UCywGl_BPp9QhD0uAcP2HsJw,Wikidata
+premier_league,Hull City,website,,https://www.wearehullcity.co.uk/,filled from Wikidata
+premier_league,Hull City,wikipedia,https://en.wikipedia.org/wiki/Hull_City_F.C.,https://en.wikipedia.org/wiki/Hull_City_A.F.C.,wikipedia page renamed/redirected
+premier_league,Everton,youtube,https://www.youtube.com/everton,https://www.youtube.com/channel/UCtK4QAczAN2mt2ow_jlGinQ,Wikidata
+premier_league,Chelsea,linkedin,,https://www.linkedin.com/company/chelsea-football-club,Wikidata
+premier_league,Chelsea,youtube,https://www.youtube.com/chelseafc,https://www.youtube.com/channel/UCU2PacFf99vhb3hNiYDmxww,Wikidata
+premier_league,Aston Villa,linkedin,,https://www.linkedin.com/company/aston-villa-football-club,official homepage
+premier_league,Nottingham Forest,tiktok,https://www.tiktok.com/@NFFC,https://www.tiktok.com/@officialnffc,Wikidata
 premier_league,Ipswich Town,facebook,https://www.facebook.com/ipswichtown,https://www.facebook.com/officialitfc,Wikidata
 premier_league,Ipswich Town,linkedin,,https://www.linkedin.com/company/ipswich-town-fc,official homepage
 premier_league,Ipswich Town,twitter,https://x.com/ipswichtown,https://x.com/official_ITFC,Wikidata
 premier_league,Ipswich Town,website,,https://www.itfc.co.uk/,filled from Wikidata
 premier_league,Ipswich Town,youtube,https://www.youtube.com/@ipswichtown,https://www.youtube.com/channel/UCjNwxJec96lMWgCXjEDhXgQ,Wikidata
-premier_league,Everton,youtube,https://www.youtube.com/everton,https://www.youtube.com/channel/UCtK4QAczAN2mt2ow_jlGinQ,Wikidata
-premier_league,Fulham,linkedin,,https://www.linkedin.com/company/fulham-fc,Wikidata
-premier_league,Fulham,youtube,https://www.youtube.com/fulhamfc,https://www.youtube.com/channel/UC2VLfz92cTT8jHIFOecC-LA,Wikidata
 premier_league,Coventry City,facebook,https://www.facebook.com/coventrycity,https://www.facebook.com/CoventryCityFC,Wikidata
 premier_league,Coventry City,instagram,https://www.instagram.com/coventrycity,https://www.instagram.com/coventrycityfcofficial,Wikidata
 premier_league,Coventry City,twitter,https://x.com/coventrycity,https://x.com/Coventry_City,Wikidata
 premier_league,Coventry City,website,,https://www.ccfc.co.uk/,filled from Wikidata
 premier_league,Coventry City,youtube,https://www.youtube.com/@coventrycity,https://www.youtube.com/channel/UCch_NWdo3JWKngAyO9XlycA,Wikidata
-premier_league,Manchester United,linkedin,,https://www.linkedin.com/company/manchester-united,Wikidata
-premier_league,Manchester United,youtube,https://www.youtube.com/manutd,https://www.youtube.com/channel/UC6yW44UGJJBvYTlfC7CRg2Q,Wikidata
 saudi_pro_league,Al-Nassr,tiktok,https://www.tiktok.com/@AlNassrFC,https://www.tiktok.com/@alnassr,Wikidata
 saudi_pro_league,Al-Nassr,youtube,https://www.youtube.com/@AlNassrFC,https://www.youtube.com/@AlNassrSaudi,Wikidata
 saudi_pro_league,Al-Hilal,linkedin,,https://www.linkedin.com/company/alhilal,official homepage
@@ -429,6 +415,7 @@ twitch_streamers,caseoh_,instagram,https://www.instagram.com/UC63anZxfVGHUEmfBAf
 twitch_streamers,caseoh_,tiktok,https://www.tiktok.com/@UC63anZxfVGHUEmfBAf5w7pw,https://www.tiktok.com/@caseohgames,Wikidata
 twitch_streamers,caseoh_,twitter,https://x.com/UC63anZxfVGHUEmfBAf5w7pw,https://x.com/CaseOh__,Wikidata
 twitch_streamers,caseoh_,website,,https://caseohgames.com/,filled from Wikidata
+twitch_streamers,caseoh_,wikipedia,,https://en.wikipedia.org/wiki/Case_Dylan_Baker,"matched by name, confirmed on Wikidata"
 twitch_streamers,GamesDoneQuick,tiktok,https://www.tiktok.com/@gamesdonequick,https://www.tiktok.com/@games.done.quick,official homepage
 twitch_streamers,GamesDoneQuick,website,,https://gamesdonequick.com/,filled from Wikidata
 twitch_streamers,GamesDoneQuick,youtube,https://www.youtube.com/@gamesdonequick,https://www.youtube.com/channel/UCI3DTtB-a3fJPjKtQ5kYHfA,Wikidata
@@ -479,11 +466,13 @@ twitch_streamers,buster,instagram,https://www.instagram.com/buster,https://www.i
 twitch_streamers,buster,tiktok,https://www.tiktok.com/@buster,https://www.tiktok.com/@busterenko_,Wikidata
 twitch_streamers,buster,twitter,https://x.com/buster,https://x.com/busterenk0,Wikidata
 twitch_streamers,buster,youtube,https://www.youtube.com/@buster,https://www.youtube.com/channel/UCve3ohcLCBO5uFoQcFGZMPQ,Wikidata
-twitch_streamers,gon_vl,instagram,https://www.instagram.com/gonvl,https://www.instagram.com/gon_vl,Wikidata
-twitch_streamers,gon_vl,twitter,https://x.com/gonvl,https://x.com/gonsan_vl,Wikidata
-twitch_streamers,gon_vl,youtube,https://www.youtube.com/@gonvl,https://www.youtube.com/channel/UCEeEFug3M-aQ62H8LOQt-YQ,Wikidata
+twitch_streamers,alanzoka,wikipedia,,https://en.wikipedia.org/wiki/Alanzoka,"matched by name, confirmed on Wikidata"
 twitch_streamers,Fanum,instagram,https://www.instagram.com/fanum,https://www.instagram.com/elfanum,Wikidata
 twitch_streamers,Fanum,youtube,https://www.youtube.com/@fanum,https://www.youtube.com/@fanumlive,Wikidata
+twitch_streamers,Cinna,instagram,https://www.instagram.com/cinna,https://www.instagram.com/cinnabrit,Wikidata
+twitch_streamers,Cinna,tiktok,https://www.tiktok.com/@cinna,https://www.tiktok.com/@cinnabrit,Wikidata
+twitch_streamers,Cinna,twitter,https://x.com/cinna,https://x.com/cinnabrit,Wikidata
+twitch_streamers,Cinna,youtube,https://www.youtube.com/@cinna,https://www.youtube.com/@Cinnabrit,Wikidata
 twitch_streamers,Ludwig,tiktok,https://www.tiktok.com/@LudwigAhgren,https://www.tiktok.com/@ludwig,Wikidata
 twitch_streamers,Ludwig,website,,https://ludwig.social/,filled from Wikidata
 twitch_streamers,deepins02,tiktok,https://www.tiktok.com/@deepins02,https://www.tiktok.com/@Deepins,Wikidata
@@ -492,6 +481,7 @@ twitch_streamers,Agent00,instagram,https://www.instagram.com/agent00,https://www
 twitch_streamers,Agent00,tiktok,https://www.tiktok.com/@agent00,https://www.tiktok.com/@callmeagentzero,Wikidata
 twitch_streamers,Agent00,twitter,https://x.com/agent00,https://x.com/CallMeAgent00,Wikidata
 twitch_streamers,Agent00,wikipedia,,https://en.wikipedia.org/wiki/Agent00,"matched by name, confirmed on Wikidata"
+twitch_streamers,Peereira7,youtube,https://www.youtube.com/@peereira7,https://www.youtube.com/channel/UCOBtOqxsioUI-fFykO2I4BQ,Wikidata
 twitch_streamers,Joe_Bartolozzi,instagram,https://www.instagram.com/joebartolozzi,https://www.instagram.com/joe.bartolozzi,Wikidata
 twitch_streamers,Joe_Bartolozzi,tiktok,https://www.tiktok.com/@joebartolozzi,https://www.tiktok.com/@joe.bartolozzi,Wikidata
 twitch_streamers,MontanaBlack88,instagram,https://www.instagram.com/montanablack88,https://www.instagram.com/montanablack,Wikidata
@@ -527,7 +517,8 @@ wnba_teams,Los Angeles Sparks,facebook,https://www.facebook.com/LASparks,https:/
 wnba_teams,Los Angeles Sparks,tiktok,https://www.tiktok.com/@LASparks,https://www.tiktok.com/@losangelessparks,Wikidata
 wnba_teams,Los Angeles Sparks,youtube,https://www.youtube.com/@LASparks,https://www.youtube.com/user/TheLosAngelesSparks,official homepage
 wnba_teams,Washington Mystics,facebook,https://www.facebook.com/WashMystics,https://www.facebook.com/WashingtonMystics,Wikidata
-wnba_teams,Connecticut Sun,linkedin,,https://www.linkedin.com/company/connecticutsun,official homepage
+wnba_teams,Connecticut Sun,website,https://sun.wnba.com/,https://www.wnba.com/,website redirects to new address
+wnba_teams,Connecticut Sun,youtube,https://www.youtube.com/@ConnecticutSun,https://www.youtube.com/user/wnba,official homepage
 wnba_teams,Chicago Sky,tiktok,https://www.tiktok.com/@chicagosky,https://www.tiktok.com/@skyeinthechi,official homepage
 wnba_teams,Chicago Sky,twitter,https://x.com/chicagosky,https://x.com/wnbachicagosky,Wikidata
 wnba_teams,Chicago Sky,youtube,https://www.youtube.com/@chicagosky,https://www.youtube.com/channel/UClV7t67vIenYud872co7Z2Q,Wikidata
@@ -545,9 +536,8 @@ motorsports,IndyCar,linkedin,,https://www.linkedin.com/company/indycar,official 
 motorsports,IndyCar,youtube,https://www.youtube.com/@indycar,https://www.youtube.com/channel/UCy1F61QvUUQXAXi2Voa_fUw,Wikidata
 motorsports,24 Hours of Le Mans,facebook,https://www.facebook.com/24hoursoflemans,https://www.facebook.com/24heuresdumans,official homepage
 motorsports,24 Hours of Le Mans,tiktok,https://www.tiktok.com/@24hoursoflemans,https://www.tiktok.com/@24heuresdumans,official homepage
-motorsports,24 Hours of Le Mans,twitter,https://x.com/24hoursoflemans,https://x.com/24heuresdumans,Wikidata
 motorsports,24 Hours of Le Mans,website,https://www.24h-lemans.com/en,https://www.24h-lemans.com/,website redirects to new address
-motorsports,24 Hours of Le Mans,youtube,https://www.youtube.com/@24hoursoflemans,https://www.youtube.com/channel/UCcidF1lygZPegIz7kgX8COw,Wikidata
+motorsports,24 Hours of Le Mans,youtube,https://www.youtube.com/@24hoursoflemans,https://www.youtube.com/@24heuresdumans,official homepage
 motorsports,World Rally Championship,facebook,https://www.facebook.com/OfficialWRC,https://www.facebook.com/WorldRally,Wikidata
 motorsports,World Rally Championship,tiktok,https://www.tiktok.com/@OfficialWRC,https://www.tiktok.com/@wrc,Wikidata
 motorsports,World Rally Championship,youtube,https://www.youtube.com/@wrc,https://www.youtube.com/channel/UC5G6kTnHXDz0WIBC2VGBOqg,Wikidata
@@ -569,7 +559,6 @@ nfl_teams,Baltimore Ravens,youtube,https://www.youtube.com/@Ravens,https://www.y
 nfl_teams,Cincinnati Bengals,linkedin,,https://www.linkedin.com/company/cincinnati-bengals,official homepage
 nfl_teams,Cleveland Browns,facebook,https://www.facebook.com/Browns,https://www.facebook.com/clevelandbrowns,official homepage
 nfl_teams,Cleveland Browns,linkedin,,https://www.linkedin.com/company/cleveland-browns,official homepage
-nfl_teams,Pittsburgh Steelers,youtube,https://www.youtube.com/@steelers,https://www.youtube.com/channel/UChaRXjMDs4ppKfnTPE6Z89w,Wikidata
 nfl_teams,Houston Texans,youtube,https://www.youtube.com/@HoustonTexans,https://www.youtube.com/channel/UCa_FcpOBe8G6VAR18RYS-aA,Wikidata
 nfl_teams,Indianapolis Colts,youtube,https://www.youtube.com/@Colts,https://www.youtube.com/channel/UCyYn26HPC4HIedifGnNbjBw,official homepage
 nfl_teams,Jacksonville Jaguars,facebook,https://www.facebook.com/Jaguars,https://www.facebook.com/jacksonvillejaguars,Wikidata
@@ -585,7 +574,7 @@ nfl_teams,Los Angeles Chargers,linkedin,,https://www.linkedin.com/company/4539,o
 nfl_teams,Los Angeles Chargers,youtube,https://www.youtube.com/@chargers,https://www.youtube.com/channel/UCUyz_gEY_N-KBU4zjt2s-uQ,official homepage
 nfl_teams,Dallas Cowboys,linkedin,,https://www.linkedin.com/company/dallascowboys,official homepage
 nfl_teams,Dallas Cowboys,youtube,https://www.youtube.com/@dallascowboys,https://www.youtube.com/channel/UCC0BPKJxAyxjQoRTYbpW0FQ,Wikidata
-nfl_teams,New York Giants,facebook,https://www.facebook.com/Giants,https://www.facebook.com/newyorkgiants,Wikidata
+nfl_teams,New York Giants,facebook,https://www.facebook.com/Giants,https://www.facebook.com/newyorkgiants,official homepage
 nfl_teams,New York Giants,linkedin,,https://www.linkedin.com/company/newyorkgiants,official homepage
 nfl_teams,New York Giants,tiktok,https://www.tiktok.com/@Giants,https://www.tiktok.com/@nygiants,official homepage
 nfl_teams,New York Giants,youtube,https://www.youtube.com/@Giants,https://www.youtube.com/channel/UCk2FqoG8dN5EAz5WU3A0D7A,official homepage
@@ -622,11 +611,11 @@ nfl_teams,Seattle Seahawks,linkedin,,https://www.linkedin.com/company/seattle-se
 nfl_teams,Seattle Seahawks,youtube,https://www.youtube.com/@Seahawks,https://www.youtube.com/channel/UCzkFCRiMcOBeef8xcaqipmw,Wikidata
 racquet_sports,Tennis,facebook,https://www.facebook.com/ITFTennis,https://www.facebook.com/WorldTennisOfficial,official homepage
 racquet_sports,Tennis,youtube,https://www.youtube.com/@ITFTennis,https://www.youtube.com/channel/UCsyvlpbK0BTEc3jec6nhPyQ,official homepage
+racquet_sports,Tennis,FLAG,,,redirects off-site to https://www.world.tennis/en/
 racquet_sports,Badminton,facebook,https://www.facebook.com/bwfmedia,https://www.facebook.com/bwfbadminton,official homepage
 racquet_sports,Badminton,youtube,https://www.youtube.com/@bwfmedia,https://www.youtube.com/user/bwf,official homepage
 racquet_sports,Pickleball,facebook,https://www.facebook.com/USAPickleball,https://www.facebook.com/usapickleballassociation,official homepage
 racquet_sports,Pickleball,youtube,https://www.youtube.com/@USAPickleball,https://www.youtube.com/user/usapickleball2,official homepage
-racquet_sports,Padel,linkedin,,https://www.linkedin.com/company/fip-international-padel-federation,official homepage
 racquet_sports,Padel,wikipedia,https://en.wikipedia.org/wiki/Padel_(sport),https://en.wikipedia.org/wiki/Padel,wikipedia page renamed/redirected
 racquet_sports,Racquetball,youtube,https://www.youtube.com/@irfracquetball,https://www.youtube.com/@irftv-internationalracquet6344,official homepage
 racquet_sports,Platform tennis,facebook,https://www.facebook.com/americanplatformtennis,https://www.facebook.com/AmericanPlatformTennisAssoc,official homepage
@@ -657,7 +646,6 @@ golf_tours,LPGA Tour,youtube,https://www.youtube.com/@lpgatour,https://www.youtu
 golf_tours,DP World Tour,wikipedia,https://en.wikipedia.org/wiki/European_Tour,https://en.wikipedia.org/wiki/PGA_European_Tour,wikipedia page renamed/redirected
 golf_tours,LIV Golf,facebook,https://www.facebook.com/livgolf,https://www.facebook.com/LIVGolfInv,Wikidata
 golf_tours,LIV Golf,instagram,https://www.instagram.com/livgolf,https://www.instagram.com/livgolfinv,Wikidata
-golf_tours,LIV Golf,tiktok,https://www.tiktok.com/@livgolf,https://www.tiktok.com/@livgolfleague,official homepage
 golf_tours,LIV Golf,twitter,https://x.com/livgolf,https://x.com/LIVGolfInv,Wikidata
 golf_tours,LIV Golf,youtube,https://www.youtube.com/@livgolf,https://www.youtube.com/channel/UCuC-Is0pVH9RudfZJw-LSmw,Wikidata
 golf_tours,PGA Tour Champions,twitter,https://x.com/pgatourchampions,https://x.com/championstour,Wikidata
@@ -779,9 +767,6 @@ nhl_teams,Florida Panthers,facebook,https://www.facebook.com/floridapanthers,htt
 nhl_teams,Florida Panthers,instagram,https://www.instagram.com/floridapanthers,https://www.instagram.com/flapanthers,Wikidata
 nhl_teams,Florida Panthers,twitter,https://x.com/floridapanthers,https://x.com/FlaPanthers,Wikidata
 nhl_teams,Florida Panthers,youtube,https://www.youtube.com/@floridapanthers,https://www.youtube.com/channel/UCSSc4wVk6telelb58RrLYdg,Wikidata
-nhl_teams,Montreal Canadiens,instagram,https://www.instagram.com/montrealcanadiens,https://www.instagram.com/canadiensmtl,Wikidata
-nhl_teams,Montreal Canadiens,twitter,https://x.com/montrealcanadiens,https://x.com/CanadiensMTL,Wikidata
-nhl_teams,Montreal Canadiens,youtube,https://www.youtube.com/@montrealcanadiens,https://www.youtube.com/channel/UCy8mtXf-Lxkyl6I6HMAq6-g,Wikidata
 nhl_teams,Ottawa Senators,instagram,https://www.instagram.com/ottawasenators,https://www.instagram.com/senators,Wikidata
 nhl_teams,Ottawa Senators,twitter,https://x.com/ottawasenators,https://x.com/Senators,Wikidata
 nhl_teams,Tampa Bay Lightning,facebook,https://www.facebook.com/tampabaylightning,https://www.facebook.com/lightningnhl,Wikidata
@@ -795,14 +780,8 @@ nhl_teams,Carolina Hurricanes,twitter,https://x.com/carolinahurricanes,https://x
 nhl_teams,Carolina Hurricanes,youtube,https://www.youtube.com/@carolinahurricanes,https://www.youtube.com/channel/UCsjx7L3gOJJYxmaEMiwxvVQ,Wikidata
 nhl_teams,Columbus Blue Jackets,instagram,https://www.instagram.com/columbusbluejackets,https://www.instagram.com/bluejacketsnhl,Wikidata
 nhl_teams,Columbus Blue Jackets,twitter,https://x.com/columbusbluejackets,https://x.com/BlueJacketsNHL,Wikidata
-nhl_teams,New Jersey Devils,twitter,https://x.com/newjerseydevils,https://x.com/NJDevils,Wikidata
 nhl_teams,New York Islanders,instagram,https://www.instagram.com/newyorkislanders,https://www.instagram.com/ny_islanders,Wikidata
 nhl_teams,New York Islanders,twitter,https://x.com/newyorkislanders,https://x.com/NYIslanders,Wikidata
-nhl_teams,New York Rangers,facebook,https://www.facebook.com/newyorkrangers,https://www.facebook.com/nyrangers,Wikidata
-nhl_teams,New York Rangers,instagram,https://www.instagram.com/newyorkrangers,https://www.instagram.com/nyrangers,Wikidata
-nhl_teams,New York Rangers,twitter,https://x.com/newyorkrangers,https://x.com/NYRangers,Wikidata
-nhl_teams,New York Rangers,youtube,https://www.youtube.com/@newyorkrangers,https://www.youtube.com/channel/UCXlX2t7ziIJpZQWZcrHGnow,Wikidata
-nhl_teams,Philadelphia Flyers,twitter,https://x.com/philadelphiaflyers,https://x.com/NHLFlyers,Wikidata
 nhl_teams,Pittsburgh Penguins,facebook,https://www.facebook.com/pittsburghpenguins,https://www.facebook.com/penguins,Wikidata
 nhl_teams,Pittsburgh Penguins,instagram,https://www.instagram.com/pittsburghpenguins,https://www.instagram.com/penguins,Wikidata
 nhl_teams,Pittsburgh Penguins,twitter,https://x.com/pittsburghpenguins,https://x.com/penguins,Wikidata
@@ -887,6 +866,7 @@ mls_teams,New York City FC,youtube,https://www.youtube.com/@newyorkcityfc,https:
 mls_teams,New York Red Bulls,tiktok,https://www.tiktok.com/@newyorkredbulls,https://www.tiktok.com/@redbullnewyork,official homepage
 mls_teams,New York Red Bulls,website,,https://www.newyorkredbulls.com/,filled from Wikidata
 mls_teams,New York Red Bulls,youtube,https://www.youtube.com/@newyorkredbulls,https://www.youtube.com/c/newyorkredbulls,official homepage
+mls_teams,Orlando City SC,linkedin,,https://www.linkedin.com/company/orlando-city-soccer,official homepage
 mls_teams,Orlando City SC,tiktok,https://www.tiktok.com/@orlandocitysc,https://www.tiktok.com/@orlandocity,official homepage
 mls_teams,Orlando City SC,website,,https://www.orlandocitysc.com,filled from Wikidata
 mls_teams,Orlando City SC,youtube,https://www.youtube.com/@orlandocitysc,https://www.youtube.com/channel/UCrCHG9q2F2U57_QSEKHWvIQ,Wikidata
@@ -911,12 +891,6 @@ mls_teams,Houston Dynamo FC,website,,https://www.houstondynamo.com,filled from W
 mls_teams,Houston Dynamo FC,youtube,https://www.youtube.com/@houstondynamofc,https://www.youtube.com/channel/UCMoXjcnOvCwUUm4M6ePY7Gg,Wikidata
 mls_teams,LA Galaxy,website,,https://www.lagalaxy.com,filled from Wikidata
 mls_teams,LA Galaxy,youtube,https://www.youtube.com/@lagalaxy,https://www.youtube.com/user/TheLAGalaxy,official homepage
-mls_teams,Los Angeles FC,facebook,https://www.facebook.com/losangelesfc,https://www.facebook.com/LAFC,Wikidata
-mls_teams,Los Angeles FC,instagram,https://www.instagram.com/losangelesfc,https://www.instagram.com/lafc,Wikidata
-mls_teams,Los Angeles FC,tiktok,https://www.tiktok.com/@losangelesfc,https://www.tiktok.com/@lafc,official homepage
-mls_teams,Los Angeles FC,twitter,https://x.com/losangelesfc,https://x.com/LAFC,Wikidata
-mls_teams,Los Angeles FC,website,,https://www.lafc.com/,filled from Wikidata
-mls_teams,Los Angeles FC,youtube,https://www.youtube.com/@losangelesfc,https://www.youtube.com/@LAFC,official homepage
 mls_teams,Minnesota United FC,facebook,https://www.facebook.com/minnesotaunitedfc,https://www.facebook.com/mnunitedfc,Wikidata
 mls_teams,Minnesota United FC,instagram,https://www.instagram.com/minnesotaunitedfc,https://www.instagram.com/mnufc,Wikidata
 mls_teams,Minnesota United FC,twitter,https://x.com/minnesotaunitedfc,https://x.com/MNUFC,Wikidata
@@ -953,6 +927,7 @@ mls_teams,St. Louis City SC,website,,https://www.stlcitysc.com/,filled from Wiki
 mls_teams,St. Louis City SC,youtube,https://www.youtube.com/@stlouiscitysc,https://www.youtube.com/channel/UCNxHd0AvwN7uhyAh7ZpRsdg,Wikidata
 mls_teams,Vancouver Whitecaps FC,facebook,https://www.facebook.com/vancouverwhitecapsfc,https://www.facebook.com/whitecapsfc,Wikidata
 mls_teams,Vancouver Whitecaps FC,instagram,https://www.instagram.com/vancouverwhitecapsfc,https://www.instagram.com/whitecapsfc,Wikidata
+mls_teams,Vancouver Whitecaps FC,tiktok,https://www.tiktok.com/@vancouverwhitecapsfc,https://www.tiktok.com/@whitecapsfc,official homepage
 mls_teams,Vancouver Whitecaps FC,twitter,https://x.com/vancouverwhitecapsfc,https://x.com/whitecapsfc,Wikidata
 mls_teams,Vancouver Whitecaps FC,website,,https://www.whitecapsfc.com/,filled from Wikidata
 mls_teams,Vancouver Whitecaps FC,youtube,https://www.youtube.com/@vancouverwhitecapsfc,https://www.youtube.com/channel/UCJ_qxVONy87ISlB2sYwIlvA,Wikidata
@@ -1178,6 +1153,7 @@ milb_teams,Rochester Red Wings,twitter,https://x.com/rochesterredwings,https://x
 milb_teams,Scranton/Wilkes-Barre RailRiders,facebook,https://www.facebook.com/scrantonwilkesbarrerailriders,https://www.facebook.com/swbrailriders,Wikidata
 milb_teams,Scranton/Wilkes-Barre RailRiders,instagram,https://www.instagram.com/scrantonwilkesbarrerailriders,https://www.instagram.com/swbrailriders,Wikidata
 milb_teams,Scranton/Wilkes-Barre RailRiders,twitter,https://x.com/scrantonwilkesbarrerailriders,https://x.com/swbrailriders,Wikidata
+milb_teams,Scranton/Wilkes-Barre RailRiders,wikipedia,https://en.wikipedia.org/wiki/Scranton/Wilkes-Barre_RailRiders,https://en.wikipedia.org/wiki/Scranton/Wilkes-Barre_Highlanders,wikipedia page renamed/redirected
 milb_teams,Toledo Mud Hens,facebook,https://www.facebook.com/toledomudhens,https://www.facebook.com/mudhens,Wikidata
 milb_teams,Toledo Mud Hens,instagram,https://www.instagram.com/toledomudhens,https://www.instagram.com/mudhens,Wikidata
 milb_teams,Toledo Mud Hens,twitter,https://x.com/toledomudhens,https://x.com/MudHens,Wikidata
@@ -1218,10 +1194,7 @@ brasileirao,Botafogo,linkedin,,https://www.linkedin.com/company/botafogo,Wikidat
 brasileirao,Botafogo,website,,https://www.botafogo.com.br/,filled from Wikidata
 brasileirao,Botafogo,wikipedia,https://en.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas,https://en.wikipedia.org/wiki/Botafogo_FR,wikipedia page renamed/redirected
 brasileirao,Botafogo,youtube,https://www.youtube.com/@botafogo,https://www.youtube.com/channel/UCFxjZDrLCOCHkUCu632AmMQ,Wikidata
-brasileirao,Cruzeiro,facebook,https://www.facebook.com/cruzeiro,https://www.facebook.com/cruzeirooficial,Wikidata
-brasileirao,Cruzeiro,website,,https://www.cruzeiro.com.br/,filled from Wikidata
 brasileirao,Cruzeiro,wikipedia,https://en.wikipedia.org/wiki/Cruzeiro_Esporte_Clube,https://en.wikipedia.org/wiki/Cruzeiro_EC,wikipedia page renamed/redirected
-brasileirao,Cruzeiro,youtube,https://www.youtube.com/@cruzeiro,https://www.youtube.com/channel/UCqifkpdmE1z3VhfQoJzwpJQ,Wikidata
 brasileirao,Fluminense,facebook,https://www.facebook.com/fluminense,https://www.facebook.com/FluminenseFC,Wikidata
 brasileirao,Fluminense,instagram,https://www.instagram.com/fluminense,https://www.instagram.com/fluminensefc,Wikidata
 brasileirao,Fluminense,linkedin,,https://www.linkedin.com/company/fluminense-football-club,Wikidata
@@ -1246,16 +1219,11 @@ brasileirao,Corinthians,linkedin,,https://www.linkedin.com/company/sccorinthians
 brasileirao,Corinthians,website,,https://www.corinthians.com.br/,filled from Wikidata
 brasileirao,Corinthians,wikipedia,https://en.wikipedia.org/wiki/Sport_Club_Corinthians_Paulista,https://en.wikipedia.org/wiki/SC_Corinthians_Paulista,wikipedia page renamed/redirected
 brasileirao,Corinthians,youtube,https://www.youtube.com/@corinthians,https://www.youtube.com/channel/UCqRraVICLr0asn90cAvkIZQ,Wikidata
-brasileirao,Fortaleza,facebook,https://www.facebook.com/fortaleza,https://www.facebook.com/FortalezaEC,Wikidata
-brasileirao,Fortaleza,instagram,https://www.instagram.com/fortaleza,https://www.instagram.com/fortalezaec,Wikidata
-brasileirao,Fortaleza,twitter,https://x.com/fortaleza,https://x.com/fortalezaec,Wikidata
-brasileirao,Fortaleza,website,,https://fortaleza1918.com.br/,filled from Wikidata
-brasileirao,Fortaleza,youtube,https://www.youtube.com/@fortaleza,https://www.youtube.com/user/siteoficialfortaleza,official homepage
 brasileirao,Bahia,facebook,https://www.facebook.com/bahia,https://www.facebook.com/ecbahia,Wikidata
 brasileirao,Bahia,instagram,https://www.instagram.com/bahia,https://www.instagram.com/ecbahia,Wikidata
 brasileirao,Bahia,tiktok,https://www.tiktok.com/@bahia,https://www.tiktok.com/@ecbahia,Wikidata
 brasileirao,Bahia,twitter,https://x.com/bahia,https://x.com/ECBahia,Wikidata
-brasileirao,Bahia,website,,https://www.esporteclubebahia.com.br/,filled from Wikidata
+brasileirao,Bahia,website,,https://esporteclubebahia.com.br/,filled from Wikidata
 brasileirao,Bahia,youtube,https://www.youtube.com/@bahia,https://www.youtube.com/channel/UCcqRCjHozEb9CQHwf_cffdQ,Wikidata
 brasileirao,Atlético Mineiro,facebook,https://www.facebook.com/atlticomineiro,https://www.facebook.com/atletico,Wikidata
 brasileirao,Atlético Mineiro,instagram,https://www.instagram.com/atlticomineiro,https://www.instagram.com/atletico,Wikidata
@@ -1285,7 +1253,7 @@ brasileirao,Vitória,youtube,https://www.youtube.com/@vitria,https://www.youtube
 brasileirao,Juventude,instagram,https://www.instagram.com/juventude,https://www.instagram.com/ecjuventude,Wikidata
 brasileirao,Juventude,tiktok,https://www.tiktok.com/@juventude,https://www.tiktok.com/@ecjuventude,Wikidata
 brasileirao,Juventude,twitter,https://x.com/juventude,https://x.com/ECJuventude,Wikidata
-brasileirao,Juventude,website,,http://www.juventude.com.br,filled from Wikidata
+brasileirao,Juventude,website,,https://www.juventude.com.br/,filled from Wikidata
 brasileirao,Juventude,youtube,https://www.youtube.com/@juventude,https://www.youtube.com/@juventube1913,Wikidata
 brasileirao,Santos,facebook,https://www.facebook.com/santos,https://www.facebook.com/santosfc,Wikidata
 brasileirao,Santos,instagram,https://www.instagram.com/santos,https://www.instagram.com/santosfc,Wikidata
@@ -1524,29 +1492,6 @@ laliga,Real Oviedo,linkedin,,https://www.linkedin.com/company/realoviedo,officia
 laliga,Real Oviedo,twitch,,https://www.twitch.tv/realoviedotv,official homepage
 laliga,Real Oviedo,website,,https://www.realoviedo.es/,filled from Wikidata
 laliga,Real Oviedo,youtube,https://www.youtube.com/@realoviedo,https://www.youtube.com/channel/UCvpFN8tLnBsjPR2BCJ-FJQA,Wikidata
-serie_a,Atalanta,facebook,https://www.facebook.com/atalanta,https://www.facebook.com/atalantabc,Wikidata
-serie_a,Atalanta,instagram,https://www.instagram.com/atalanta,https://www.instagram.com/atalantabc,Wikidata
-serie_a,Atalanta,linkedin,,https://www.linkedin.com/company/atalantabc,Wikidata
-serie_a,Atalanta,tiktok,https://www.tiktok.com/@atalanta,https://www.tiktok.com/@atalanta_bc,Wikidata
-serie_a,Atalanta,twitter,https://x.com/atalanta,https://x.com/Atalanta_BC,Wikidata
-serie_a,Atalanta,website,,https://www.atalanta.it,filled from Wikidata
-serie_a,Atalanta,youtube,https://www.youtube.com/@atalanta,https://www.youtube.com/channel/UC0R-isVeRhMDe3vFTWP5Spg,Wikidata
-serie_a,Bologna,facebook,https://www.facebook.com/bologna,https://www.facebook.com/bfc1909official,Wikidata
-serie_a,Bologna,instagram,https://www.instagram.com/bologna,https://www.instagram.com/bolognafc1909,Wikidata
-serie_a,Bologna,linkedin,,https://www.linkedin.com/company/bologna-f-c-1909-s-p-a-,Wikidata
-serie_a,Bologna,tiktok,https://www.tiktok.com/@bologna,https://www.tiktok.com/@bolognafootballclub,Wikidata
-serie_a,Bologna,twitch,,https://www.twitch.tv/bolognaesports,official homepage
-serie_a,Bologna,twitter,https://x.com/bologna,https://x.com/BfcOfficialPage,Wikidata
-serie_a,Bologna,website,,https://www.bolognafc.it,filled from Wikidata
-serie_a,Bologna,youtube,https://www.youtube.com/@bologna,https://www.youtube.com/channel/UCaUywe79ysewBvPXljIZ__w,Wikidata
-serie_a,Cagliari,facebook,https://www.facebook.com/cagliari,https://www.facebook.com/cagliaricalcio,Wikidata
-serie_a,Cagliari,instagram,https://www.instagram.com/cagliari,https://www.instagram.com/cagliaricalcio,Wikidata
-serie_a,Cagliari,linkedin,,https://www.linkedin.com/company/cagliari-calcio,Wikidata
-serie_a,Cagliari,tiktok,https://www.tiktok.com/@cagliari,https://www.tiktok.com/@cagliaricalcio,Wikidata
-serie_a,Cagliari,twitch,,https://www.twitch.tv/cagliaricalcio,Wikidata
-serie_a,Cagliari,twitter,https://x.com/cagliari,https://x.com/CagliariCalcio,Wikidata
-serie_a,Cagliari,website,,https://cagliaricalcio.com,filled from Wikidata
-serie_a,Cagliari,youtube,https://www.youtube.com/@cagliari,https://www.youtube.com/channel/UCKPvGWyCL62gKy-i_Fz_CJA,Wikidata
 serie_a,Como,facebook,https://www.facebook.com/como,https://www.facebook.com/como1907srl,Wikidata
 serie_a,Como,instagram,https://www.instagram.com/como,https://www.instagram.com/comofootball,Wikidata
 serie_a,Como,tiktok,https://www.tiktok.com/@como,https://www.tiktok.com/@comofootball1907,Wikidata
@@ -1623,7 +1568,9 @@ serie_a,Parma,website,,https://www.parmacalcio1913.com,filled from Wikidata
 serie_a,Parma,youtube,https://www.youtube.com/@parma,https://www.youtube.com/c/ParmaCalcio1913,official homepage
 serie_a,Pisa,facebook,https://www.facebook.com/pisa,https://www.facebook.com/pisasportingclub,Wikidata
 serie_a,Pisa,instagram,https://www.instagram.com/pisa,https://www.instagram.com/pisasportingclub,Wikidata
+serie_a,Pisa,linkedin,,https://www.linkedin.com/company/pisa-sporting-club-1909,official homepage
 serie_a,Pisa,tiktok,https://www.tiktok.com/@pisa,https://www.tiktok.com/@pisasportingclub,Wikidata
+serie_a,Pisa,twitch,,https://www.twitch.tv/pisasportingclub,official homepage
 serie_a,Pisa,twitter,https://x.com/pisa,https://x.com/PisaSC,Wikidata
 serie_a,Pisa,website,,https://pisasportingclub.com,filled from Wikidata
 serie_a,Pisa,wikipedia,https://en.wikipedia.org/wiki/Pisa_S.C.,https://en.wikipedia.org/wiki/Pisa_SC,wikipedia page renamed/redirected
@@ -1684,9 +1631,6 @@ ligue1,AS Monaco,twitch,,https://www.twitch.tv/asmonaco,official homepage
 ligue1,AS Monaco,twitter,https://x.com/asmonaco,https://x.com/AS_Monaco,Wikidata
 ligue1,AS Monaco,website,,https://asmonaco.com,filled from Wikidata
 ligue1,AS Monaco,youtube,https://www.youtube.com/@asmonaco,https://www.youtube.com/channel/UCHy548EHHX9f-ETJlm18Jiw,Wikidata
-ligue1,OGC Nice,linkedin,,https://www.linkedin.com/company/ogcnice,official homepage
-ligue1,OGC Nice,website,,https://www.ogcnice.com,filled from Wikidata
-ligue1,OGC Nice,youtube,https://www.youtube.com/@ogcnice,https://www.youtube.com/channel/UCAvm8jHWe-8K2kZK-7ynIHA,Wikidata
 ligue1,Lille OSC,facebook,https://www.facebook.com/lilleosc,https://www.facebook.com/Losc,Wikidata
 ligue1,Lille OSC,instagram,https://www.instagram.com/lilleosc,https://www.instagram.com/losclive,Wikidata
 ligue1,Lille OSC,tiktok,https://www.tiktok.com/@lilleosc,https://www.tiktok.com/@losc,Wikidata
@@ -1698,9 +1642,6 @@ ligue1,Olympique Lyonnais,linkedin,,https://www.linkedin.com/company/olympique-l
 ligue1,Olympique Lyonnais,tiktok,https://www.tiktok.com/@olympiquelyonnais,https://www.tiktok.com/@ol_officiel,Wikidata
 ligue1,Olympique Lyonnais,twitter,https://x.com/olympiquelyonnais,https://x.com/OL,Wikidata
 ligue1,Olympique Lyonnais,website,,https://www.ol.fr,filled from Wikidata
-ligue1,RC Lens,linkedin,,https://www.linkedin.com/company/racingclubdelens,official homepage
-ligue1,RC Lens,website,,https://www.rclens.fr,filled from Wikidata
-ligue1,RC Lens,youtube,https://www.youtube.com/@rclens,https://www.youtube.com/channel/UCE-f1Taamum6q2S-Ve4koSw,Wikidata
 ligue1,Stade Brestois 29,facebook,https://www.facebook.com/stadebrestois29,https://www.facebook.com/sb29off,Wikidata
 ligue1,Stade Brestois 29,tiktok,https://www.tiktok.com/@stadebrestois29,https://www.tiktok.com/@stadebrestois,Wikidata
 ligue1,Stade Brestois 29,twitter,https://x.com/stadebrestois29,https://x.com/SB29,Wikidata
@@ -1716,11 +1657,6 @@ ligue1,RC Strasbourg Alsace,youtube,https://www.youtube.com/@rcstrasbourgalsace,
 ligue1,Toulouse FC,linkedin,,https://www.linkedin.com/company/toulousefc,Wikidata
 ligue1,Toulouse FC,website,,https://www.toulousefc.com,filled from Wikidata
 ligue1,Toulouse FC,youtube,https://www.youtube.com/@toulousefc,https://www.youtube.com/channel/UCYXs6c0q6Fdlltd5SyrQnjw,Wikidata
-ligue1,AJ Auxerre,facebook,https://www.facebook.com/ajauxerre,https://www.facebook.com/ajaofficiel,Wikidata
-ligue1,AJ Auxerre,instagram,https://www.instagram.com/ajauxerre,https://www.instagram.com/aja,Wikidata
-ligue1,AJ Auxerre,twitter,https://x.com/ajauxerre,https://x.com/AJA,Wikidata
-ligue1,AJ Auxerre,website,,https://www.aja.fr,filled from Wikidata
-ligue1,AJ Auxerre,youtube,https://www.youtube.com/@ajauxerre,https://www.youtube.com/channel/UCSbKMu2GkvGa5-_K90SciAw,official homepage
 ligue1,Stade Rennais FC,facebook,https://www.facebook.com/staderennaisfc,https://www.facebook.com/staderennais,Wikidata
 ligue1,Stade Rennais FC,linkedin,,https://www.linkedin.com/company/staderennaisfc,official homepage
 ligue1,Stade Rennais FC,twitch,,https://www.twitch.tv/srfc_officiel,Wikidata
@@ -1728,8 +1664,6 @@ ligue1,Stade Rennais FC,twitter,https://x.com/staderennaisfc,https://x.com/stade
 ligue1,Stade Rennais FC,website,,https://www.staderennais.com,filled from Wikidata
 ligue1,Stade Rennais FC,wikipedia,https://en.wikipedia.org/wiki/Stade_Rennais_F.C.,https://en.wikipedia.org/wiki/Stade_Rennais_FC,wikipedia page renamed/redirected
 ligue1,Stade Rennais FC,youtube,https://www.youtube.com/@staderennaisfc,https://www.youtube.com/c/staderennaisfcofficiel,official homepage
-ligue1,FC Nantes,website,,https://www.fcnantes.com,filled from Wikidata
-ligue1,FC Nantes,youtube,https://www.youtube.com/@fcnantes,https://www.youtube.com/channel/UC4sn_Eq3_g9Al4JhdYysj0g,Wikidata
 ligue1,Angers SCO,instagram,https://www.instagram.com/angerssco,https://www.instagram.com/angers_sco,Wikidata
 ligue1,Angers SCO,linkedin,,https://www.linkedin.com/company/angerssco,official homepage
 ligue1,Angers SCO,website,,https://angers-sco.fr,filled from Wikidata
@@ -1869,8 +1803,6 @@ sp500,American Water Works,website,,http://www.amwater.com/,filled from Wikidata
 sp500,Ameriprise Financial,facebook,https://www.facebook.com/ameriprisefinancial,https://www.facebook.com/Ameriprise,Wikidata
 sp500,Ameriprise Financial,twitter,https://x.com/ameriprisefinancial,https://x.com/Ameriprise,Wikidata
 sp500,Ameriprise Financial,website,,https://www.ameriprise.com/,filled from Wikidata
-sp500,Ametek,facebook,https://www.facebook.com/ametek,https://www.facebook.com/AMETEKInc,official homepage
-sp500,Ametek,linkedin,,https://www.linkedin.com/company/ametek,official homepage
 sp500,Ametek,twitter,https://x.com/ametek,https://x.com/ametekinc,Wikidata
 sp500,Ametek,website,,https://www.ametek.com/,filled from Wikidata
 sp500,Amgen,facebook,https://www.facebook.com/amgen,https://www.facebook.com/amgenbiotech,official homepage
@@ -1924,7 +1856,10 @@ sp500,Archer Daniels Midland,linkedin,,https://www.linkedin.com/company/adm,offi
 sp500,Archer Daniels Midland,twitter,https://x.com/archerdanielsmidland,https://x.com/admupdates,Wikidata
 sp500,Archer Daniels Midland,website,,https://adm.com/,filled from Wikidata
 sp500,Ares Management,website,,http://www.aresmgmt.com/,filled from Wikidata
+sp500,Arista Networks,facebook,https://www.facebook.com/aristanetworks,https://www.facebook.com/AristaNW,official homepage
+sp500,Arista Networks,linkedin,,https://www.linkedin.com/company/arista-networks-inc,official homepage
 sp500,Arista Networks,website,,https://www.arista.com/,filled from Wikidata
+sp500,Arista Networks,youtube,https://www.youtube.com/@aristanetworks,https://www.youtube.com/user/AristaNetworks,official homepage
 sp500,Arthur J. Gallagher & Co.,facebook,https://www.facebook.com/arthurjgallagherco,https://www.facebook.com/GallagherGlobal,Wikidata
 sp500,Arthur J. Gallagher & Co.,instagram,https://www.instagram.com/arthurjgallagherco,https://www.instagram.com/gallagherglobal,official homepage
 sp500,Arthur J. Gallagher & Co.,linkedin,,https://www.linkedin.com/company/gallagher-global,official homepage
@@ -1988,7 +1923,6 @@ sp500,BlackRock,linkedin,,https://www.linkedin.com/company/blackrock,official ho
 sp500,BlackRock,website,,https://www.blackrock.com,filled from Wikidata
 sp500,BlackRock,youtube,https://www.youtube.com/@blackrock,https://www.youtube.com/@blackrockdeutschland,Wikidata
 sp500,Blackstone Inc.,facebook,https://www.facebook.com/blackstoneinc,https://www.facebook.com/blackstone,Wikidata
-sp500,Blackstone Inc.,instagram,https://www.instagram.com/blackstoneinc,https://www.instagram.com/blackstone,official homepage
 sp500,Blackstone Inc.,linkedin,,https://www.linkedin.com/company/blackstonegroup,Wikidata
 sp500,Blackstone Inc.,tiktok,https://www.tiktok.com/@blackstoneinc,https://www.tiktok.com/@blackstonepublishing,Wikidata
 sp500,Blackstone Inc.,twitter,https://x.com/blackstoneinc,https://x.com/blackstone,Wikidata
@@ -2003,8 +1937,6 @@ sp500,BNY Mellon,youtube,https://www.youtube.com/@bnymellon,https://www.youtube.
 sp500,Boeing,linkedin,,https://www.linkedin.com/company/boeing,Wikidata
 sp500,Boeing,website,,https://www.boeing.com:443/,filled from Wikidata
 sp500,Boeing,youtube,https://www.youtube.com/@boeing,https://www.youtube.com/channel/UC9IEkprr46ScglWU79HF5qQ,Wikidata
-sp500,Booking Holdings,linkedin,,https://www.linkedin.com/company/bookingholdings,Wikidata
-sp500,Booking Holdings,website,,https://bookingholdings.com/,filled from Wikidata
 sp500,Boston Scientific,instagram,https://www.instagram.com/bostonscientific,https://www.instagram.com/bostonsci,official homepage
 sp500,Boston Scientific,linkedin,,https://www.linkedin.com/company/boston-scientific,Wikidata
 sp500,Boston Scientific,twitter,https://x.com/bostonscientific,https://x.com/bostonsci,Wikidata
@@ -2048,10 +1980,8 @@ sp500,C.H. Robinson,website,,https://www.chrobinson.com/,filled from Wikidata
 sp500,C.H. Robinson,wikipedia,https://en.wikipedia.org/wiki/C.H._Robinson,https://en.wikipedia.org/wiki/C._H._Robinson,wikipedia page renamed/redirected
 sp500,C.H. Robinson,youtube,https://www.youtube.com/@chrobinson,https://www.youtube.com/user/CHRobinsonWorldwide,official homepage
 sp500,Cadence Design Systems,facebook,https://www.facebook.com/cadencedesignsystems,https://www.facebook.com/CadenceDesign,Wikidata
-sp500,Cadence Design Systems,linkedin,,https://www.linkedin.com/company/Cadence,official homepage
 sp500,Cadence Design Systems,twitter,https://x.com/cadencedesignsystems,https://x.com/cadence,Wikidata
 sp500,Cadence Design Systems,website,,https://www.cadence.com/,filled from Wikidata
-sp500,Cadence Design Systems,youtube,https://www.youtube.com/@cadencedesignsystems,https://www.youtube.com/user/CadenceDesign,official homepage
 sp500,Camden Property Trust,facebook,https://www.facebook.com/camdenpropertytrust,https://www.facebook.com/CamdenLiving,Wikidata
 sp500,Camden Property Trust,instagram,https://www.instagram.com/camdenpropertytrust,https://www.instagram.com/camdenliving,Wikidata
 sp500,Camden Property Trust,linkedin,,https://www.linkedin.com/company/camden-property-trust,Wikidata
@@ -2178,7 +2108,6 @@ sp500,CMS Energy,website,,https://www.cmsenergy.com/,filled from Wikidata
 sp500,Coca-Cola Company (The),FLAG,,,wikipedia page not found: Coca-Cola Company (The)
 sp500,Cognizant,website,,https://www.cognizant.com,filled from Wikidata
 sp500,Cognizant,youtube,https://www.youtube.com/@cognizant,https://www.youtube.com/channel/UCXscwCVOk653HlNY9wwES_w,Wikidata
-sp500,Coherent Corp.,instagram,https://www.instagram.com/coherentcorp,https://www.instagram.com/coherent_corp,official homepage
 sp500,Coherent Corp.,linkedin,,https://www.linkedin.com/company/coherent-corp,official homepage
 sp500,Coherent Corp.,twitter,https://x.com/coherentcorp,https://x.com/iiviinc,Wikidata
 sp500,Coherent Corp.,website,,https://www.coherent.com/,filled from Wikidata
@@ -2192,8 +2121,6 @@ sp500,Colgate-Palmolive,website,,http://www.colgatepalmolive.com/,filled from Wi
 sp500,Comcast,website,,https://corporate.comcast.com/,filled from Wikidata
 sp500,Comfort Systems USA,linkedin,,https://www.linkedin.com/company/comfort-systems-usa,official homepage
 sp500,Comfort Systems USA,website,,https://comfortsystemsusa.com/,filled from Wikidata
-sp500,Conagra Brands,instagram,https://www.instagram.com/conagrabrands,https://www.instagram.com/birdseyevegetables,official homepage
-sp500,Conagra Brands,linkedin,,https://www.linkedin.com/company/conagra-brands,official homepage
 sp500,Conagra Brands,website,,https://www.conagrabrands.com/,filled from Wikidata
 sp500,Conagra Brands,youtube,https://www.youtube.com/@conagrabrands,https://www.youtube.com/@conagra_foodservice,Wikidata
 sp500,ConocoPhillips,linkedin,,https://www.linkedin.com/company/conocophillips,official homepage
@@ -2215,11 +2142,11 @@ sp500,Copart,website,,https://www.copart.com/,filled from Wikidata
 sp500,Corning Inc.,linkedin,,https://www.linkedin.com/company/corning-incorporated,Wikidata
 sp500,Corning Inc.,website,,http://www.corning.com/,filled from Wikidata
 sp500,Corning Inc.,youtube,https://www.youtube.com/@corninginc,https://www.youtube.com/channel/UCGyKit14usd5PNw_nZ-8gKQ,Wikidata
-sp500,Corpay,facebook,https://www.facebook.com/corpay,https://www.facebook.com/corpayinc,official homepage
-sp500,Corpay,linkedin,,https://www.linkedin.com/company/corpay,official homepage
-sp500,Corpay,twitter,https://x.com/corpay,https://x.com/getcorpay,official homepage
+sp500,Corpay,facebook,https://www.facebook.com/corpay,https://www.facebook.com/corpayinc,Wikidata
+sp500,Corpay,linkedin,,https://www.linkedin.com/company/corpay,Wikidata
+sp500,Corpay,twitter,https://x.com/corpay,https://x.com/getcorpay,Wikidata
 sp500,Corpay,website,,https://www.corpay.com/,filled from Wikidata
-sp500,Corpay,youtube,https://www.youtube.com/@corpay,https://www.youtube.com/@GetCorpay,official homepage
+sp500,Corpay,youtube,https://www.youtube.com/@corpay,https://www.youtube.com/@getcorpay,Wikidata
 sp500,Corteva,facebook,https://www.facebook.com/corteva,https://www.facebook.com/CortevaUS,Wikidata
 sp500,Corteva,linkedin,,https://www.linkedin.com/company/corteva,Wikidata
 sp500,Corteva,website,,https://www.corteva.com/,filled from Wikidata
@@ -2237,12 +2164,7 @@ sp500,Crown Castle,facebook,https://www.facebook.com/crowncastle,https://www.fac
 sp500,Crown Castle,linkedin,,https://www.linkedin.com/company/crown-castle,official homepage
 sp500,Crown Castle,website,,https://www.crowncastle.com/,filled from Wikidata
 sp500,Crown Castle,youtube,https://www.youtube.com/@crowncastle,https://www.youtube.com/@crowncastleusa,Wikidata
-sp500,CSX Corporation,facebook,https://www.facebook.com/csxcorporation,https://www.facebook.com/OfficialCSX,official homepage
-sp500,CSX Corporation,instagram,https://www.instagram.com/csxcorporation,https://www.instagram.com/OfficialCSX,official homepage
-sp500,CSX Corporation,linkedin,,https://www.linkedin.com/company/csx-transportation,official homepage
-sp500,CSX Corporation,twitter,https://x.com/csxcorporation,https://x.com/CSX,official homepage
 sp500,CSX Corporation,website,,https://www.csx.com/,filled from Wikidata
-sp500,Cummins,linkedin,,https://www.linkedin.com/company/cummins-inc,official homepage
 sp500,Cummins,website,,https://www.cummins.com,filled from Wikidata
 sp500,CVS Health,facebook,https://www.facebook.com/cvshealth,https://www.facebook.com/CVS,Wikidata
 sp500,CVS Health,linkedin,,https://www.linkedin.com/company/cvs-health,official homepage
@@ -2274,13 +2196,6 @@ sp500,Dell Technologies,facebook,https://www.facebook.com/delltechnologies,https
 sp500,Dell Technologies,linkedin,,https://www.linkedin.com/company/delltechnologies,Wikidata
 sp500,Dell Technologies,twitter,https://x.com/delltechnologies,https://x.com/DellTech,Wikidata
 sp500,Dell Technologies,website,,http://www.delltechnologies.com/,filled from Wikidata
-sp500,Delta Air Lines,facebook,https://www.facebook.com/deltaairlines,https://www.facebook.com/delta,Wikidata
-sp500,Delta Air Lines,instagram,https://www.instagram.com/deltaairlines,https://www.instagram.com/delta,Wikidata
-sp500,Delta Air Lines,linkedin,,https://www.linkedin.com/company/delta-air-lines,Wikidata
-sp500,Delta Air Lines,tiktok,https://www.tiktok.com/@deltaairlines,https://www.tiktok.com/@delta,Wikidata
-sp500,Delta Air Lines,twitter,https://x.com/deltaairlines,https://x.com/Delta,Wikidata
-sp500,Delta Air Lines,website,,https://www.delta.com/,filled from Wikidata
-sp500,Delta Air Lines,youtube,https://www.youtube.com/@deltaairlines,https://www.youtube.com/channel/UCjSrVD08nsyPDCNRjqSV7yA,Wikidata
 sp500,Devon Energy,linkedin,,https://www.linkedin.com/company/devon-energy,official homepage
 sp500,Devon Energy,website,,https://www.devonenergy.com/,filled from Wikidata
 sp500,Dexcom,linkedin,,https://www.linkedin.com/company/dexcom,official homepage
@@ -2343,8 +2258,10 @@ sp500,Edison International,instagram,https://www.instagram.com/edisoninternation
 sp500,Edison International,linkedin,,https://www.linkedin.com/company/edison-international,official homepage
 sp500,Edison International,twitter,https://x.com/edisoninternational,https://x.com/edisonintl,official homepage
 sp500,Edison International,website,,https://www.edison.com/,filled from Wikidata
+sp500,Edwards Lifesciences,linkedin,,https://www.linkedin.com/company/edwards-lifesciences,official homepage
 sp500,Edwards Lifesciences,twitter,https://x.com/edwardslifesciences,https://x.com/EdwardsLifesci,Wikidata
 sp500,Edwards Lifesciences,website,,http://www.EdwardsLifesciences.com/,filled from Wikidata
+sp500,Edwards Lifesciences,youtube,https://www.youtube.com/@edwardslifesciences,https://www.youtube.com/user/EdwardsGlobal,official homepage
 sp500,Electronic Arts,facebook,https://www.facebook.com/electronicarts,https://www.facebook.com/EA,Wikidata
 sp500,Electronic Arts,instagram,https://www.instagram.com/electronicarts,https://www.instagram.com/ea,Wikidata
 sp500,Electronic Arts,linkedin,,https://www.linkedin.com/company/electronic-arts,Wikidata
@@ -2378,9 +2295,6 @@ sp500,Equifax,website,,https://www.equifax.com,filled from Wikidata
 sp500,Equinix,linkedin,,https://www.linkedin.com/company/equinix,official homepage
 sp500,Equinix,website,,https://www.equinix.com,filled from Wikidata
 sp500,Equinix,youtube,https://www.youtube.com/@equinix,https://www.youtube.com/channel/UC9xshmMk-FKjqKCLOKklQQw,Wikidata
-sp500,Equity Residential,facebook,https://www.facebook.com/equityresidential,https://www.facebook.com/equityapartments,Wikidata
-sp500,Equity Residential,twitter,https://x.com/equityresidential,https://x.com/equityres,Wikidata
-sp500,Equity Residential,website,,https://www.equityapartments.com/,filled from Wikidata
 sp500,Equity Residential,wikipedia,https://en.wikipedia.org/wiki/Equity_Residential,https://en.wikipedia.org/wiki/Vivmark_Residential,wikipedia page renamed/redirected
 sp500,Erie Indemnity,facebook,https://www.facebook.com/erieindemnity,https://www.facebook.com/erieinsurance,Wikidata
 sp500,Erie Indemnity,linkedin,,https://www.linkedin.com/company/erie-insurance-group,Wikidata
@@ -2417,7 +2331,7 @@ sp500,Expeditors International,website,,https://www.expeditors.com/,filled from 
 sp500,Expeditors International,youtube,https://www.youtube.com/@expeditorsinternational,https://www.youtube.com/channel/UCfE8Aj5mScioVpE2nOBp6tg,official homepage
 sp500,Extra Space Storage,facebook,https://www.facebook.com/extraspacestorage,https://www.facebook.com/extraspace,Wikidata
 sp500,Extra Space Storage,instagram,https://www.instagram.com/extraspacestorage,https://www.instagram.com/extraspace,Wikidata
-sp500,Extra Space Storage,linkedin,,https://www.linkedin.com/company/https://www.linkedin.com/company/extraspace/,Wikidata
+sp500,Extra Space Storage,linkedin,,https://www.linkedin.com/company/extraspace,Wikidata
 sp500,Extra Space Storage,twitter,https://x.com/extraspacestorage,https://x.com/extraspace,Wikidata
 sp500,Extra Space Storage,website,,https://www.extraspace.com,filled from Wikidata
 sp500,ExxonMobil,website,,https://corporate.exxonmobil.com/,filled from Wikidata
@@ -2428,7 +2342,6 @@ sp500,"F5, Inc.",linkedin,,https://www.linkedin.com/company/f5,Wikidata
 sp500,"F5, Inc.",twitter,https://x.com/f5inc,https://x.com/f5,Wikidata
 sp500,"F5, Inc.",website,,https://www.f5.com/,filled from Wikidata
 sp500,"F5, Inc.",youtube,https://www.youtube.com/@f5inc,https://www.youtube.com/channel/UCygAPH6oWFdZ_MPGASS4gwQ,Wikidata
-sp500,FactSet,website,,https://www.factset.com:443/,filled from Wikidata
 sp500,Fair Isaac,twitter,https://x.com/fairisaac,https://x.com/FICO,Wikidata
 sp500,Fair Isaac,website,,https://www.fico.com/,filled from Wikidata
 sp500,Fair Isaac,wikipedia,https://en.wikipedia.org/wiki/Fair_Isaac,https://en.wikipedia.org/wiki/FICO,wikipedia page renamed/redirected
@@ -2524,9 +2437,8 @@ sp500,General Mills,website,,https://www.generalmills.com/,filled from Wikidata
 sp500,General Motors,twitter,https://x.com/generalmotors,https://x.com/GM,Wikidata
 sp500,General Motors,website,,https://www.gm.com/,filled from Wikidata
 sp500,Genuine Parts Company,instagram,https://www.instagram.com/genuinepartscompany,https://www.instagram.com/genuine.parts.company,Wikidata
-sp500,Genuine Parts Company,linkedin,,https://www.linkedin.com/company/genuine-parts-company,official homepage
 sp500,Genuine Parts Company,twitter,https://x.com/genuinepartscompany,https://x.com/napaknowhow,Wikidata
-sp500,Genuine Parts Company,website,,https://www.genpt.com/,filled from Wikidata
+sp500,Genuine Parts Company,website,,http://www.genpt.com,filled from Wikidata
 sp500,Genuine Parts Company,youtube,https://www.youtube.com/@genuinepartscompany,https://www.youtube.com/@genuinepartscompany2798,Wikidata
 sp500,Gilead Sciences,linkedin,,https://www.linkedin.com/company/gilead-sciences,official homepage
 sp500,Gilead Sciences,website,,https://www.gilead.com/,filled from Wikidata
@@ -2570,7 +2482,7 @@ sp500,Honeywell,website,,https://www.honeywell.com/,filled from Wikidata
 sp500,Honeywell,youtube,https://www.youtube.com/@honeywell,https://www.youtube.com/user/honeywell,official homepage
 sp500,Hormel Foods,facebook,https://www.facebook.com/hormelfoods,https://www.facebook.com/HormelFoodsCorp,Wikidata
 sp500,Hormel Foods,linkedin,,https://www.linkedin.com/company/hormel-foods,official homepage
-sp500,Hormel Foods,website,,https://www.hormel.com/,filled from Wikidata
+sp500,Hormel Foods,website,,https://www.hormel.com:443/,filled from Wikidata
 sp500,Hormel Foods,youtube,https://www.youtube.com/@hormelfoods,https://www.youtube.com/channel/UCoxIAxNie9GVKD2Fq0QLjTw,Wikidata
 sp500,Host Hotels & Resorts,linkedin,,https://www.linkedin.com/company/host-hotels-&amp;-resorts,official homepage
 sp500,Host Hotels & Resorts,website,,https://www.hosthotels.com/,filled from Wikidata
@@ -2711,7 +2623,7 @@ sp500,Kimberly-Clark,facebook,https://www.facebook.com/kimberlyclark,https://www
 sp500,Kimberly-Clark,instagram,https://www.instagram.com/kimberlyclark,https://www.instagram.com/kccorp,Wikidata
 sp500,Kimberly-Clark,linkedin,,https://www.linkedin.com/company/kimberly-clark,Wikidata
 sp500,Kimberly-Clark,twitter,https://x.com/kimberlyclark,https://x.com/kccorp,Wikidata
-sp500,Kimberly-Clark,website,,https://www.kimberly-clark.com/,filled from Wikidata
+sp500,Kimberly-Clark,website,,http://www.kimberly-clark.com,filled from Wikidata
 sp500,Kimberly-Clark,youtube,https://www.youtube.com/@kimberlyclark,https://www.youtube.com/channel/UCQTji98_5hWkvusJTrCMJSg,Wikidata
 sp500,Kimco Realty,website,,https://www.kimcorealty.com/,filled from Wikidata
 sp500,Kinder Morgan,facebook,https://www.facebook.com/kindermorgan,https://www.facebook.com/KinderMorganInc,Wikidata
@@ -2723,7 +2635,6 @@ sp500,KKR & Co.,linkedin,,https://www.linkedin.com/company/kkr,Wikidata
 sp500,KKR & Co.,twitter,https://x.com/kkrco,https://x.com/kkr_co,Wikidata
 sp500,KKR & Co.,website,,https://www.kkr.com/,filled from Wikidata
 sp500,KKR & Co.,youtube,https://www.youtube.com/@kkrco,https://www.youtube.com/@kohlbergkravisroberts,Wikidata
-sp500,KLA Corporation,facebook,https://www.facebook.com/klacorporation,https://www.facebook.com/KLAcorp,official homepage
 sp500,KLA Corporation,linkedin,,https://www.linkedin.com/company/klacorp,Wikidata
 sp500,KLA Corporation,twitter,https://x.com/klacorporation,https://x.com/klacorp,Wikidata
 sp500,KLA Corporation,website,,https://www.kla.com/,filled from Wikidata
@@ -2734,6 +2645,7 @@ sp500,Kraft Heinz,twitter,https://x.com/kraftheinz,https://x.com/KraftHeinzCo,Wi
 sp500,Kraft Heinz,website,,https://www.kraftheinzcompany.com/,filled from Wikidata
 sp500,Kroger,instagram,https://www.instagram.com/kroger,https://www.instagram.com/krogerco,Wikidata
 sp500,Kroger,website,,https://www.kroger.com,filled from Wikidata
+sp500,Kroger,youtube,https://www.youtube.com/@kroger,https://www.youtube.com/channel/UCjlF9Z_Fz-0siGLYYIIcIYw,Wikidata
 sp500,L3Harris,facebook,https://www.facebook.com/l3harris,https://www.facebook.com/L3HarrisTechnologies,Wikidata
 sp500,L3Harris,instagram,https://www.instagram.com/l3harris,https://www.instagram.com/l3harristech,Wikidata
 sp500,L3Harris,linkedin,,https://www.linkedin.com/company/l3harris-technologies,official homepage
@@ -2767,9 +2679,6 @@ sp500,Lilly (Eli),FLAG,,,wikipedia page not found: Lilly (Eli)
 sp500,Linde plc,linkedin,,https://www.linkedin.com/company/linde,Wikidata
 sp500,Linde plc,website,,https://www.linde.com/,filled from Wikidata
 sp500,Linde plc,youtube,https://www.youtube.com/@lindeplc,https://www.youtube.com/channel/UCS-WwuHZhM6anBIgoFvTbYg,Wikidata
-sp500,Live Nation Entertainment,facebook,https://www.facebook.com/livenationentertainment,https://www.facebook.com/LiveNation,official homepage
-sp500,Live Nation Entertainment,instagram,https://www.instagram.com/livenationentertainment,https://www.instagram.com/livenation,official homepage
-sp500,Live Nation Entertainment,linkedin,,https://www.linkedin.com/company/live-nation,official homepage
 sp500,Live Nation Entertainment,twitter,https://x.com/livenationentertainment,https://x.com/livenationgsa,Wikidata
 sp500,Live Nation Entertainment,website,,https://www.livenationentertainment.com/,filled from Wikidata
 sp500,Live Nation Entertainment,youtube,https://www.youtube.com/@livenationentertainment,https://www.youtube.com/channel/UCHyN_VqlbQF8ZGo09oCRwwQ,Wikidata
@@ -2820,12 +2729,6 @@ sp500,Masco,youtube,https://www.youtube.com/@masco,https://www.youtube.com/@masc
 sp500,Mastercard,linkedin,,https://www.linkedin.com/company/mastercard,Wikidata
 sp500,Mastercard,website,,https://www.mastercard.com/,filled from Wikidata
 sp500,Mastercard,youtube,https://www.youtube.com/@mastercard,https://www.youtube.com/channel/UCDy8zqsb1-0qFZqG689fZ3Q,Wikidata
-sp500,McCormick & Company,facebook,https://www.facebook.com/mccormickcompany,https://www.facebook.com/McCormickSpice,Wikidata
-sp500,McCormick & Company,instagram,https://www.instagram.com/mccormickcompany,https://www.instagram.com/mccormickspice,Wikidata
-sp500,McCormick & Company,linkedin,,https://www.linkedin.com/company/mccormick,official homepage
-sp500,McCormick & Company,twitter,https://x.com/mccormickcompany,https://x.com/McCormickCorp,Wikidata
-sp500,McCormick & Company,website,,https://www.mccormickcorporation.com/,filled from Wikidata
-sp500,McCormick & Company,youtube,https://www.youtube.com/@mccormickcompany,https://www.youtube.com/channel/UCnB2eTGbUxEuRHtkAx0j71A,Wikidata
 sp500,McDonald's,linkedin,,https://www.linkedin.com/company/2677,Wikidata
 sp500,McDonald's,website,,https://www.mcdonalds.com,filled from Wikidata
 sp500,McDonald's,youtube,https://www.youtube.com/@mcdonalds,https://www.youtube.com/channel/UCRI5ZedBs0_BYY4PlxD6m7w,Wikidata
@@ -2849,7 +2752,6 @@ sp500,Meta Platforms,linkedin,,https://www.linkedin.com/company/meta,Wikidata
 sp500,Meta Platforms,twitter,https://x.com/metaplatforms,https://x.com/Meta,Wikidata
 sp500,Meta Platforms,website,,https://www.meta.com/,filled from Wikidata
 sp500,Meta Platforms,youtube,https://www.youtube.com/@metaplatforms,https://www.youtube.com/channel/UC04FyDIvYXNecpbG8gyOw4A,Wikidata
-sp500,MetLife,linkedin,,https://www.linkedin.com/company/metlife,official homepage
 sp500,MetLife,website,,https://www.metlife.com,filled from Wikidata
 sp500,MetLife,youtube,https://www.youtube.com/@metlife,https://www.youtube.com/@metlifekorea,Wikidata
 sp500,Mettler Toledo,website,,http://www.mt.com,filled from Wikidata
@@ -2968,8 +2870,6 @@ sp500,Nucor,instagram,https://www.instagram.com/nucor,https://www.instagram.com/
 sp500,Nucor,linkedin,,https://www.linkedin.com/company/nucor-corporation,official homepage
 sp500,Nucor,website,,https://nucor.com/,filled from Wikidata
 sp500,Nucor,youtube,https://www.youtube.com/@nucor,https://www.youtube.com/@Nucor_Corporation,official homepage
-sp500,Nvidia,linkedin,,https://www.linkedin.com/company/nvidia,Wikidata
-sp500,Nvidia,website,,https://www.nvidia.com/,filled from Wikidata
 sp500,"NVR, Inc.",facebook,https://www.facebook.com/nvrinc,https://www.facebook.com/ryanhomesdifference,official homepage
 sp500,"NVR, Inc.",instagram,https://www.instagram.com/nvrinc,https://www.instagram.com/ryanhomes,official homepage
 sp500,"NVR, Inc.",website,,https://www.nvrinc.com/,filled from Wikidata
@@ -2991,9 +2891,11 @@ sp500,Omnicom Group,twitter,https://x.com/omnicomgroup,https://x.com/omnicom,Wik
 sp500,Omnicom Group,website,,https://www.omnicomgroup.com/,filled from Wikidata
 sp500,ON Semiconductor,facebook,https://www.facebook.com/onsemiconductor,https://www.facebook.com/onsemi,Wikidata
 sp500,ON Semiconductor,instagram,https://www.instagram.com/onsemiconductor,https://www.instagram.com/onsemi_official,Wikidata
+sp500,ON Semiconductor,linkedin,,https://www.linkedin.com/company/on-semiconductor,official homepage
 sp500,ON Semiconductor,twitter,https://x.com/onsemiconductor,https://x.com/onsemi,Wikidata
 sp500,ON Semiconductor,website,,https://www.onsemi.com/,filled from Wikidata
 sp500,ON Semiconductor,wikipedia,https://en.wikipedia.org/wiki/ON_Semiconductor,https://en.wikipedia.org/wiki/Onsemi,wikipedia page renamed/redirected
+sp500,ON Semiconductor,youtube,https://www.youtube.com/@onsemiconductor,https://www.youtube.com/user/ONSemiconductor,official homepage
 sp500,Oneok,facebook,https://www.facebook.com/oneok,https://www.facebook.com/ONEOKInc,Wikidata
 sp500,Oneok,instagram,https://www.instagram.com/oneok,https://www.instagram.com/oneok_inc,Wikidata
 sp500,Oneok,linkedin,,https://www.linkedin.com/company/oneok,official homepage
@@ -3050,11 +2952,6 @@ sp500,PG&E Corporation,twitter,https://x.com/pgecorporation,https://x.com/pge4me
 sp500,PG&E Corporation,website,,https://www.pge.com/,filled from Wikidata
 sp500,PG&E Corporation,wikipedia,https://en.wikipedia.org/wiki/PG&E_Corporation,https://en.wikipedia.org/wiki/Pacific_Gas_and_Electric_Company,wikipedia page renamed/redirected
 sp500,PG&E Corporation,youtube,https://www.youtube.com/@pgecorporation,https://www.youtube.com/user/pgevideo,official homepage
-sp500,Philip Morris International,facebook,https://www.facebook.com/philipmorrisinternational,https://www.facebook.com/InsidePMI,Wikidata
-sp500,Philip Morris International,linkedin,,https://www.linkedin.com/company/insidepmi,Wikidata
-sp500,Philip Morris International,twitter,https://x.com/philipmorrisinternational,https://x.com/InsidePMI,Wikidata
-sp500,Philip Morris International,website,,https://www.pmi.com/,filled from Wikidata
-sp500,Philip Morris International,youtube,https://www.youtube.com/@philipmorrisinternational,https://www.youtube.com/channel/UC8Ljkwa0c7Njol3g7LGW2Ww,Wikidata
 sp500,Phillips 66,facebook,https://www.facebook.com/phillips66,https://www.facebook.com/Phillips66Co,Wikidata
 sp500,Phillips 66,instagram,https://www.instagram.com/phillips66,https://www.instagram.com/phillips66co,Wikidata
 sp500,Phillips 66,linkedin,,https://www.linkedin.com/company/phillips66co,official homepage
@@ -3169,13 +3066,7 @@ sp500,Revvity,linkedin,,https://www.linkedin.com/company/revvity,Wikidata
 sp500,Revvity,twitter,https://x.com/revvity,https://x.com/RevvityInc,Wikidata
 sp500,Revvity,website,,http://revvity.com/,filled from Wikidata
 sp500,Revvity,youtube,https://www.youtube.com/@revvity,https://www.youtube.com/channel/UCUqLrqOpUUwhz3UaLn78tVQ,Wikidata
-sp500,Robinhood Markets,facebook,https://www.facebook.com/robinhoodmarkets,https://www.facebook.com/robinhoodapp,Wikidata
-sp500,Robinhood Markets,instagram,https://www.instagram.com/robinhoodmarkets,https://www.instagram.com/robinhoodapp,Wikidata
-sp500,Robinhood Markets,linkedin,,https://www.linkedin.com/company/robinhood,Wikidata
-sp500,Robinhood Markets,tiktok,https://www.tiktok.com/@robinhoodmarkets,https://www.tiktok.com/@robinhoodapp,official homepage
-sp500,Robinhood Markets,twitter,https://x.com/robinhoodmarkets,https://x.com/robinhoodapp,Wikidata
-sp500,Robinhood Markets,website,,https://www.robinhood.com,filled from Wikidata
-sp500,Robinhood Markets,youtube,https://www.youtube.com/@robinhoodmarkets,https://www.youtube.com/channel/UCY55VHsy1umgvR35gl5bmUw,Wikidata
+sp500,Robinhood Markets,wikipedia,https://en.wikipedia.org/wiki/Robinhood_Markets,https://en.wikipedia.org/wiki/Robinhood_(company),wikipedia page renamed/redirected
 sp500,Rockwell Automation,facebook,https://www.facebook.com/rockwellautomation,https://www.facebook.com/ROKAutomation,Wikidata
 sp500,Rockwell Automation,instagram,https://www.instagram.com/rockwellautomation,https://www.instagram.com/rokautomation,Wikidata
 sp500,Rockwell Automation,twitter,https://x.com/rockwellautomation,https://x.com/rokautomation,Wikidata
@@ -3196,7 +3087,6 @@ sp500,Salesforce,facebook,https://www.facebook.com/salesforce,https://www.facebo
 sp500,Salesforce,linkedin,,https://www.linkedin.com/company/salesforce,Wikidata
 sp500,Salesforce,website,,https://www.salesforce.com,filled from Wikidata
 sp500,Sandisk,linkedin,,https://www.linkedin.com/company/sandisk,Wikidata
-sp500,Sandisk,website,,https://www.sandisk.com/,filled from Wikidata
 sp500,Sandisk,youtube,https://www.youtube.com/@sandisk,https://www.youtube.com/channel/UCqXoT2w9gl8YNC6JM7t_Xng,Wikidata
 sp500,SBA Communications,linkedin,,https://www.linkedin.com/company/sba-communications,official homepage
 sp500,SBA Communications,website,,https://www.sbasite.com/,filled from Wikidata
@@ -3214,8 +3104,10 @@ sp500,Seagate Technology,twitter,https://x.com/seagatetechnology,https://x.com/s
 sp500,Seagate Technology,website,,https://www.seagate.com/,filled from Wikidata
 sp500,Seagate Technology,youtube,https://www.youtube.com/@seagatetechnology,https://www.youtube.com/channel/UC6nPUTO22UXVxD8uOei8BjA,Wikidata
 sp500,Sempra,instagram,https://www.instagram.com/sempra,https://www.instagram.com/sempraenergy,Wikidata
+sp500,Sempra,linkedin,,https://www.linkedin.com/company/165918,official homepage
 sp500,Sempra,twitter,https://x.com/sempra,https://x.com/SempraEnergy,Wikidata
-sp500,Sempra,website,,http://www.sempra.com/,filled from Wikidata
+sp500,Sempra,website,,https://www.sempra.com/,filled from Wikidata
+sp500,Sempra,youtube,https://www.youtube.com/@sempra,https://www.youtube.com/channel/UCoEiXZY70ssYubUVqfpPJhA,official homepage
 sp500,ServiceNow,instagram,https://www.instagram.com/servicenow,https://www.instagram.com/lifeatnow,Wikidata
 sp500,ServiceNow,website,,https://www.servicenow.com,filled from Wikidata
 sp500,Sherwin-Williams,facebook,https://www.facebook.com/sherwinwilliams,https://www.facebook.com/SherwinWilliamsforYourHome,Wikidata
@@ -3274,13 +3166,6 @@ sp500,Stryker Corporation,linkedin,,https://www.linkedin.com/company/stryker,Wik
 sp500,Stryker Corporation,twitter,https://x.com/strykercorporation,https://x.com/stryker_jobs,Wikidata
 sp500,Stryker Corporation,website,,https://stryker.com,filled from Wikidata
 sp500,Stryker Corporation,youtube,https://www.youtube.com/@strykercorporation,https://www.youtube.com/channel/UCmOY0v_SbO5ykRxsFlKifRg,Wikidata
-sp500,Supermicro,twitter,https://x.com/supermicro,https://x.com/supermicro_smci,Wikidata
-sp500,Supermicro,website,,https://www.supermicro.com/,filled from Wikidata
-sp500,Supermicro,youtube,https://www.youtube.com/@supermicro,https://www.youtube.com/channel/UCrE6-2q7uNnfkNiMhF4Ok2w,Wikidata
-sp500,Synchrony Financial,instagram,https://www.instagram.com/synchronyfinancial,https://www.instagram.com/synchrony,Wikidata
-sp500,Synchrony Financial,linkedin,,https://www.linkedin.com/company/synchrony-financial,Wikidata
-sp500,Synchrony Financial,twitter,https://x.com/synchronyfinancial,https://x.com/synchrony,Wikidata
-sp500,Synchrony Financial,website,,https://www.synchronybank.com/,filled from Wikidata
 sp500,Synopsys,instagram,https://www.instagram.com/synopsys,https://www.instagram.com/synopsyslife,official homepage
 sp500,Synopsys,linkedin,,https://www.linkedin.com/company/synopsys,official homepage
 sp500,Synopsys,website,,https://www.synopsys.com/,filled from Wikidata
@@ -3324,7 +3209,7 @@ sp500,Texas Instruments,twitter,https://x.com/texasinstruments,https://x.com/txi
 sp500,Texas Instruments,website,,https://www.ti.com/,filled from Wikidata
 sp500,Texas Instruments,youtube,https://www.youtube.com/@texasinstruments,https://www.youtube.com/channel/UC-EXTfLnOmCKVRJrv8xoGrQ,Wikidata
 sp500,Texas Pacific Land Corporation,website,,https://www.texaspacific.com/,filled from Wikidata
-sp500,Textron,facebook,https://www.facebook.com/textron,https://www.facebook.com/photo.php,official homepage
+sp500,Textron,facebook,https://www.facebook.com/textron,https://www.facebook.com/251775460288937,official homepage
 sp500,Textron,linkedin,,https://www.linkedin.com/company/textron,official homepage
 sp500,Textron,website,,https://www.textron.com/,filled from Wikidata
 sp500,Thermo Fisher Scientific,facebook,https://www.facebook.com/thermofisherscientific,https://www.facebook.com/ThermoFisherJapan,Wikidata
@@ -3349,7 +3234,7 @@ sp500,Trane Technologies,twitter,https://x.com/tranetechnologies,https://x.com/t
 sp500,Trane Technologies,website,,https://www.tranetechnologies.com,filled from Wikidata
 sp500,Trane Technologies,youtube,https://www.youtube.com/@tranetechnologies,https://www.youtube.com/channel/UCsLsVDb_r7aohV1FNWqevuA,official homepage
 sp500,TransDigm Group,linkedin,,https://www.linkedin.com/company/transdigmgrp,Wikidata
-sp500,TransDigm Group,website,,https://www.transdigm.com/,filled from Wikidata
+sp500,TransDigm Group,website,,http://www.transdigm.com/,filled from Wikidata
 sp500,Travelers Companies (The),FLAG,,,wikipedia page not found: Travelers Companies (The)
 sp500,Trimble Inc.,facebook,https://www.facebook.com/trimbleinc,https://www.facebook.com/TrimbleCorporate,Wikidata
 sp500,Trimble Inc.,twitter,https://x.com/trimbleinc,https://x.com/TrimbleCorpNews,Wikidata
@@ -3436,9 +3321,10 @@ sp500,Vertex Pharmaceuticals,youtube,https://www.youtube.com/@vertexpharmaceutic
 sp500,Vertiv,linkedin,,https://www.linkedin.com/company/vertiv,official homepage
 sp500,Vertiv,website,,https://www.vertiv.com/,filled from Wikidata
 sp500,Vertiv,youtube,https://www.youtube.com/@vertiv,https://www.youtube.com/c/vertiv,official homepage
+sp500,Viatris,instagram,https://www.instagram.com/viatris,https://www.instagram.com/viatrisinc,official homepage
 sp500,Viatris,linkedin,,https://www.linkedin.com/company/viatris,Wikidata
 sp500,Viatris,twitter,https://x.com/viatris,https://x.com/ViatrisInc,Wikidata
-sp500,Viatris,website,,https://www.viatris.com/en,filled from Wikidata
+sp500,Viatris,website,,https://www.viatris.com/,filled from Wikidata
 sp500,Vici Properties,linkedin,,https://www.linkedin.com/company/vici-properties-inc,Wikidata
 sp500,Vici Properties,twitter,https://x.com/viciproperties,https://x.com/ViciProp,Wikidata
 sp500,Vici Properties,website,,https://viciproperties.com/,filled from Wikidata
@@ -3535,6 +3421,8 @@ combat_sports,Mixed martial arts (MMA),facebook,https://www.facebook.com/mixedma
 combat_sports,Mixed martial arts (MMA),instagram,https://www.instagram.com/mixedmartialartsmma,https://www.instagram.com/immafed,official homepage
 combat_sports,Mixed martial arts (MMA),twitter,https://x.com/mixedmartialartsmma,https://x.com/immafed,official homepage
 combat_sports,Judo,instagram,https://www.instagram.com/judo,https://www.instagram.com/judogallery,official homepage
+combat_sports,Judo,linkedin,,https://www.linkedin.com/company/international-judo-federation,official homepage
+combat_sports,Judo,tiktok,https://www.tiktok.com/@judo,https://www.tiktok.com/@judogallery,official homepage
 combat_sports,Karate,instagram,https://www.instagram.com/karate,https://www.instagram.com/worldkaratefederation,official homepage
 combat_sports,Karate,linkedin,,https://www.linkedin.com/company/world-karate-federation,official homepage
 combat_sports,Karate,tiktok,https://www.tiktok.com/@karate,https://www.tiktok.com/@worldkaratefederation,official homepage
@@ -3548,11 +3436,6 @@ combat_sports,Muay Thai,facebook,https://www.facebook.com/muaythai,https://www.f
 combat_sports,Muay Thai,instagram,https://www.instagram.com/muaythai,https://www.instagram.com/ifmaofficial,official homepage
 combat_sports,Muay Thai,twitter,https://x.com/muaythai,https://x.com/ifma_muaythai,official homepage
 combat_sports,Muay Thai,youtube,https://www.youtube.com/@muaythai,https://www.youtube.com/channel/UCJfoE7xvY5TSee7WOh2sMbw,official homepage
-combat_sports,Kickboxing,facebook,https://www.facebook.com/kickboxing,https://www.facebook.com/world.kickboxing.federation,official homepage
-combat_sports,Kickboxing,instagram,https://www.instagram.com/kickboxing,https://www.instagram.com/wako.kickboxing.official,official homepage
-combat_sports,Kickboxing,tiktok,https://www.tiktok.com/@kickboxing,https://www.tiktok.com/@wako.kickboxing,official homepage
-combat_sports,Kickboxing,twitter,https://x.com/kickboxing,https://x.com/kickboxing_wako,official homepage
-combat_sports,Kickboxing,youtube,https://www.youtube.com/@kickboxing,https://www.youtube.com/c/WAKOKickboxing,official homepage
 combat_sports,Fencing,facebook,https://www.facebook.com/fencing,https://www.facebook.com/fie.org,official homepage
 combat_sports,Fencing,instagram,https://www.instagram.com/fencing,https://www.instagram.com/fencing_fie,official homepage
 combat_sports,Fencing,twitter,https://x.com/fencing,https://x.com/FIE_fencing,official homepage
@@ -3562,9 +3445,6 @@ combat_sports,Sambo,instagram,https://www.instagram.com/sambo,https://www.instag
 combat_sports,Sambo,twitter,https://x.com/sambo,https://x.com/sambofias,official homepage
 combat_sports,Sambo,youtube,https://www.youtube.com/@sambo,https://www.youtube.com/user/SAMBOFIAS,official homepage
 sporting_events,FIFA World Cup,youtube,https://www.youtube.com/@fifaworldcup,https://www.youtube.com/channel/UCpcTrCXblq78GZrTUTLWeBw,Wikidata
-sporting_events,UEFA Champions League,instagram,https://www.instagram.com/uefachampionsleague,https://www.instagram.com/championsleague,Wikidata
-sporting_events,UEFA Champions League,tiktok,https://www.tiktok.com/@uefachampionsleague,https://www.tiktok.com/@championsleague,Wikidata
-sporting_events,UEFA Champions League,twitter,https://x.com/uefachampionsleague,https://x.com/ChampionsLeague,Wikidata
 sporting_events,ICC Cricket World Cup,facebook,https://www.facebook.com/icccricketworldcup,https://www.facebook.com/cricketworldcup,Wikidata
 sporting_events,ICC Cricket World Cup,instagram,https://www.instagram.com/icccricketworldcup,https://www.instagram.com/cricketworldcup,Wikidata
 sporting_events,ICC Cricket World Cup,twitter,https://x.com/icccricketworldcup,https://x.com/cricketworldcup,Wikidata
@@ -3593,16 +3473,11 @@ sporting_events,Indianapolis 500,twitter,https://x.com/indianapolis500,https://x
 sporting_events,Kentucky Derby,youtube,https://www.youtube.com/@kentuckyderby,https://www.youtube.com/user/kentuckyderby,official homepage
 sporting_events,World Series,FLAG,,,website looks dead (404) and Wikidata has no replacement
 sporting_events,NBA Finals,website,https://www.nba.com/playoffs,https://www.nba.com/playoffs/2026,website redirects to new address
-sporting_events,Stanley Cup Finals,facebook,https://www.facebook.com/stanleycupfinals,https://www.facebook.com/NHL,official homepage
 sporting_events,Stanley Cup Finals,instagram,https://www.instagram.com/stanleycupfinals,https://www.instagram.com/nhl,official homepage
 sporting_events,Stanley Cup Finals,tiktok,https://www.tiktok.com/@stanleycupfinals,https://www.tiktok.com/@nhl,official homepage
 sporting_events,Stanley Cup Finals,twitch,,https://www.twitch.tv/nhl,official homepage
 sporting_events,Stanley Cup Finals,twitter,https://x.com/stanleycupfinals,https://x.com/nhl,official homepage
 sporting_events,Stanley Cup Finals,wikipedia,https://en.wikipedia.org/wiki/Stanley_Cup_Finals,https://en.wikipedia.org/wiki/Stanley_Cup_Final,wikipedia page renamed/redirected
-sporting_events,Daytona 500,facebook,https://www.facebook.com/daytona500,https://www.facebook.com/Daytona,official homepage
-sporting_events,Daytona 500,instagram,https://www.instagram.com/daytona500,https://www.instagram.com/daytona,official homepage
-sporting_events,Daytona 500,tiktok,https://www.tiktok.com/@daytona500,https://www.tiktok.com/@nascar,official homepage
-sporting_events,Daytona 500,twitter,https://x.com/daytona500,https://x.com/daytona,official homepage
 sporting_events,The Open Championship,facebook,https://www.facebook.com/theopenchampionship,https://www.facebook.com/The-Open-Championship,Wikidata
 sporting_events,The Open Championship,instagram,https://www.instagram.com/theopenchampionship,https://www.instagram.com/theopen,official homepage
 sporting_events,The Open Championship,linkedin,,https://www.linkedin.com/company/the-open-hospitality,official homepage
@@ -3674,6 +3549,7 @@ streaming_services,Peacock,twitter,https://x.com/peacock,https://x.com/peacockTV
 streaming_services,Peacock,youtube,https://www.youtube.com/@peacock,https://www.youtube.com/channel/UCPgMAS8woHJ_o_OZdTR7kcQ,Wikidata
 streaming_services,Tubi,facebook,https://www.facebook.com/tubi,https://www.facebook.com/tubitv,Wikidata
 streaming_services,Tubi,linkedin,,https://www.linkedin.com/company/tubi-tv,Wikidata
+streaming_services,The Roku Channel,website,https://therokuchannel.roku.com/,https://app.roku.com/,website redirects to new address
 streaming_services,The Roku Channel,youtube,https://www.youtube.com/@therokuchannel,https://www.youtube.com/channel/UCR4sKQm7_z8IrZ79O7v10ng,Wikidata
 streaming_services,Sling TV,facebook,https://www.facebook.com/slingtv,https://www.facebook.com/sling,Wikidata
 streaming_services,Sling TV,instagram,https://www.instagram.com/slingtv,https://www.instagram.com/sling,Wikidata
@@ -3742,6 +3618,7 @@ streaming_services,SoundCloud,twitch,,https://www.twitch.tv/SoundCloud,Wikidata
 streaming_services,SoundCloud,youtube,https://www.youtube.com/@soundcloud,https://www.youtube.com/channel/UChvgKLo-q2GXzsJBL4gubbw,Wikidata
 streaming_services,Pandora,twitter,https://x.com/pandora,https://x.com/pandoramusic,Wikidata
 streaming_services,Audible,twitter,https://x.com/audible,https://x.com/audible_com,Wikidata
+streaming_services,Audible,wikipedia,https://en.wikipedia.org/wiki/Audible_(service),"https://en.wikipedia.org/wiki/Audible,_Inc.",wikipedia page renamed/redirected
 streaming_services,Audible,youtube,https://www.youtube.com/@audible,https://www.youtube.com/channel/UCRqjvP8KCzc5ayy0W2Gu8QA,Wikidata
 streaming_services,Patreon,youtube,https://www.youtube.com/@patreon,https://www.youtube.com/channel/UCDzJ8RDhYJ_l4Eq_WeEG39g,Wikidata
 vg_franchises,Mario,website,,https://mario.nintendo.com/,filled from Wikidata
@@ -3754,6 +3631,7 @@ vg_franchises,Pokémon,website,,https://www.pokemon.com/,filled from Wikidata
 vg_franchises,Pokémon,youtube,https://www.youtube.com/@pokmon,https://www.youtube.com/channel/UCFctpiB_Hnlk3ejWfHqSm6Q,Wikidata
 vg_franchises,Call of Duty,website,,https://www.callofduty.com/,filled from Wikidata
 vg_franchises,Call of Duty,youtube,https://www.youtube.com/@callofduty,https://www.youtube.com/channel/UC9YydG57epLqxA9cTzZXSeQ,Wikidata
+vg_franchises,Grand Theft Auto,website,,https://www.rockstargames.com/games?franchise=grand-theft-auto,filled from Wikidata
 vg_franchises,EA Sports FC (FIFA),website,,https://www.ea.com/games/ea-sports-fc,filled from Wikidata
 vg_franchises,The Legend of Zelda,facebook,https://www.facebook.com/thelegendofzelda,https://www.facebook.com/LegendofZeldaUK,Wikidata
 vg_franchises,The Legend of Zelda,twitter,https://x.com/thelegendofzelda,https://x.com/ZeldaOfficialJP,Wikidata
@@ -3774,8 +3652,6 @@ vg_franchises,Need for Speed,website,,https://www.ea.com/games/need-for-speed,fi
 vg_franchises,Need for Speed,youtube,https://www.youtube.com/@needforspeed,https://www.youtube.com/channel/UCXXBi6rvC-u8VDZRD23F7tw,Wikidata
 vg_franchises,Battlefield,website,,https://www.ea.com/games/battlefield,filled from Wikidata
 vg_franchises,Battlefield,youtube,https://www.youtube.com/@battlefield,https://www.youtube.com/channel/UCvNBXWGykQrWb7kPAn5eLUQ,Wikidata
-vg_franchises,Madden NFL,twitch,,https://www.twitch.tv/eamaddennfl,Wikidata
-vg_franchises,Madden NFL,twitter,https://x.com/maddennfl,https://x.com/EAMaddenNFL,Wikidata
 vg_franchises,Sonic the Hedgehog,facebook,https://www.facebook.com/sonicthehedgehog,https://www.facebook.com/Sonic,Wikidata
 vg_franchises,Sonic the Hedgehog,twitter,https://x.com/sonicthehedgehog,https://x.com/SonicOfficialJP,Wikidata
 vg_franchises,Sonic the Hedgehog,website,,https://www.sonicthehedgehog.com/,filled from Wikidata
@@ -3865,9 +3741,8 @@ vg_platforms,Nintendo DS,facebook,https://www.facebook.com/nintendods,https://ww
 vg_platforms,Nintendo DS,instagram,https://www.instagram.com/nintendods,https://www.instagram.com/nintendoamerica,official homepage
 vg_platforms,Nintendo DS,twitter,https://x.com/nintendods,https://x.com/NintendoAmerica,official homepage
 vg_platforms,Nintendo DS,website,,https://www.nintendo.com/,filled from Wikidata
-vg_platforms,Nintendo GameCube,website,,https://www.nintendo.co.jp/ngc/index.html,filled from Wikidata
 vg_platforms,PlayStation (PS1),facebook,https://www.facebook.com/playstationps1,https://www.facebook.com/PlayStationJapan,Wikidata
-vg_platforms,PlayStation (PS1),instagram,https://www.instagram.com/playstationps1,https://www.instagram.com/playstation,official homepage
+vg_platforms,PlayStation (PS1),instagram,https://www.instagram.com/playstationps1,https://www.instagram.com/PlayStation,official homepage
 vg_platforms,PlayStation (PS1),twitter,https://x.com/playstationps1,https://x.com/PlayStation,official homepage
 vg_platforms,PlayStation (PS1),website,,https://playstation.com,filled from Wikidata
 vg_platforms,PlayStation (PS1),youtube,https://www.youtube.com/@playstationps1,https://www.youtube.com/channel/UCuxCfwN3SbOX2LR2sG-MoLw,Wikidata
@@ -3876,7 +3751,6 @@ vg_platforms,PlayStation 3,twitter,https://x.com/playstation3,https://x.com/Play
 vg_platforms,PlayStation 3,website,,https://www.playstation.com/en-us/ps5/games/,filled from Wikidata
 vg_platforms,PlayStation Portable,facebook,https://www.facebook.com/playstationportable,https://www.facebook.com/PlayStationJapan,Wikidata
 vg_platforms,PlayStation Portable,website,,http://www.fr.PlayStation.com/psp,filled from Wikidata
-vg_platforms,PlayStation Vita,website,,https://www.playstation.com/en-us/ps5/games/,filled from Wikidata
 vg_platforms,Xbox,website,,https://www.xbox.com/,filled from Wikidata
 vg_platforms,Xbox,youtube,https://www.youtube.com/@xbox,https://www.youtube.com/user/xbox,official homepage
 vg_platforms,Xbox 360,facebook,https://www.facebook.com/xbox360,https://www.facebook.com/xbox.cz,Wikidata
@@ -3892,6 +3766,7 @@ vg_platforms,Steam (PC platform),twitter,https://x.com/steampcplatform,https://x
 vg_platforms,Steam (PC platform),website,,https://store.steampowered.com,filled from Wikidata
 vg_publishers,Nintendo,instagram,https://www.instagram.com/nintendo,https://www.instagram.com/nintendoamerica,official homepage
 vg_publishers,Sony Interactive Entertainment,facebook,https://www.facebook.com/sonyinteractiveentertainment,https://www.facebook.com/playstation,official homepage
+vg_publishers,Sony Interactive Entertainment,instagram,https://www.instagram.com/sonyinteractiveentertainment,https://www.instagram.com/PlayStation,official homepage
 vg_publishers,Sony Interactive Entertainment,twitter,https://x.com/sonyinteractiveentertainment,https://x.com/PlayStation,official homepage
 vg_publishers,Sony Interactive Entertainment,youtube,https://www.youtube.com/@sonyinteractiveentertainment,https://www.youtube.com/user/playstation,official homepage
 vg_publishers,Xbox Game Studios,facebook,https://www.facebook.com/xboxgamestudios,https://www.facebook.com/xbox,official homepage
@@ -3908,8 +3783,6 @@ vg_publishers,Electronic Arts,youtube,https://www.youtube.com/@electronicarts,ht
 vg_publishers,Activision Blizzard,facebook,https://www.facebook.com/activisionblizzard,https://www.facebook.com/activision.blizzard.atvi,Wikidata
 vg_publishers,Activision Blizzard,linkedin,,https://www.linkedin.com/company/activision-blizzard,Wikidata
 vg_publishers,Activision Blizzard,twitter,https://x.com/activisionblizzard,https://x.com/ATVI_AB,Wikidata
-vg_publishers,Ubisoft,linkedin,,https://www.linkedin.com/company/ubisoft,Wikidata
-vg_publishers,Ubisoft,twitch,,https://www.twitch.tv/ubisoft,Wikidata
 vg_publishers,Take-Two Interactive,instagram,https://www.instagram.com/taketwointeractive,https://www.instagram.com/taketwocareers,Wikidata
 vg_publishers,Rockstar Games,linkedin,,https://www.linkedin.com/company/rockstar-games,Wikidata
 vg_publishers,Rockstar Games,twitch,,https://www.twitch.tv/RockstarGames,Wikidata
@@ -3940,7 +3813,6 @@ vg_publishers,Warner Bros. Games,facebook,https://www.facebook.com/warnerbrosgam
 vg_publishers,Warner Bros. Games,instagram,https://www.instagram.com/warnerbrosgames,https://www.instagram.com/wbgames,Wikidata
 vg_publishers,Warner Bros. Games,twitch,,https://www.twitch.tv/wbgameslive,Wikidata
 vg_publishers,Warner Bros. Games,twitter,https://x.com/warnerbrosgames,https://x.com/WBGames,Wikidata
-vg_publishers,Warner Bros. Games,website,https://www.wbgames.com/,https://warnerbrosgames.com/,website redirects to new address
 vg_publishers,Warner Bros. Games,youtube,https://www.youtube.com/@warnerbrosgames,https://www.youtube.com/channel/UCHqAOjD1bj-PvtPcK8qDFMQ,Wikidata
 vg_publishers,NetEase Games,facebook,https://www.facebook.com/neteasegames,https://www.facebook.com/NetEaseOfficial,Wikidata
 vg_publishers,NetEase Games,twitter,https://x.com/neteasegames,https://x.com/NetEaseGames_EN,official homepage
@@ -4128,14 +4000,13 @@ cpg_brands,Listerine,twitter,https://x.com/listerine,https://x.com/ListerineGlob
 cpg_brands,Listerine,website,,https://www.listerine.com/,filled from Wikidata
 cpg_brands,Listerine,youtube,https://www.youtube.com/@listerine,https://www.youtube.com/@ListerineUS,Wikidata
 cpg_brands,Huggies,website,,https://www.huggies.com/,filled from Wikidata
-cpg_brands,Huggies,youtube,https://www.youtube.com/@huggies,https://www.youtube.com/user/hughuggies,official homepage
-cpg_brands,Kleenex,website,,https://www.kleenex.com/,filled from Wikidata
-cpg_brands,Kleenex,youtube,https://www.youtube.com/@kleenex,https://www.youtube.com/user/kleenex,official homepage
+cpg_brands,Kleenex,website,,https://www.kleenex.com/en-us/,filled from Wikidata
 cpg_brands,Red Bull,twitch,,https://www.twitch.tv/redbull,Wikidata
 cpg_brands,Red Bull,website,,https://www.redbull.com/at-de/energydrink,filled from Wikidata
-cpg_brands,Chobani,website,,https://www.chobani.com/,filled from Wikidata
+cpg_brands,Chobani,website,,https://chobani.com/,filled from Wikidata
 cpg_brands,Chobani,youtube,https://www.youtube.com/@chobani,https://www.youtube.com/channel/UCRgbKT-Ukvus3jUMxq3_nDQ,Wikidata
 cpg_brands,Nutella,facebook,https://www.facebook.com/nutella,https://www.facebook.com/nutellausa,official homepage
+cpg_brands,Nutella,tiktok,https://www.tiktok.com/@nutella,https://www.tiktok.com/@nutella_us,official homepage
 cpg_brands,Nutella,twitter,https://x.com/nutella,https://x.com/NutellaUSA,Wikidata
 cpg_brands,Nutella,website,,https://www.nutella.com,filled from Wikidata
 leagues_revenue,National Football League (NFL),facebook,https://www.facebook.com/nationalfootballleaguenfl,https://www.facebook.com/NFL,Wikidata
@@ -4202,9 +4073,6 @@ leagues_revenue,Minor League Baseball (MiLB),tiktok,https://www.tiktok.com/@mino
 leagues_revenue,Minor League Baseball (MiLB),twitter,https://x.com/minorleaguebaseballmilb,https://x.com/MiLB,Wikidata
 leagues_revenue,Minor League Baseball (MiLB),website,,https://www.milb.com/,filled from Wikidata
 leagues_revenue,Minor League Baseball (MiLB),youtube,https://www.youtube.com/@minorleaguebaseballmilb,https://www.youtube.com/@minorleaguebaseball,Wikidata
-leagues_revenue,EuroLeague,facebook,https://www.facebook.com/euroleague,https://www.facebook.com/TheEuroleague,Wikidata
-leagues_revenue,EuroLeague,website,,https://www.euroleaguebasketball.net/euroleague,filled from Wikidata
-leagues_revenue,EuroLeague,youtube,https://www.youtube.com/@euroleague,https://www.youtube.com/channel/UCGr3nR_XH9r6E5b09ZJAT9w,Wikidata
 leagues_revenue,Eredivisie,linkedin,,https://www.linkedin.com/company/eredivisie-cv,Wikidata
 leagues_revenue,Eredivisie,website,,https://eredivisie.nl/,filled from Wikidata
 leagues_revenue,Eredivisie,youtube,https://www.youtube.com/@eredivisie,https://www.youtube.com/@vriendenloterijeredivisie,Wikidata
@@ -4215,11 +4083,6 @@ leagues_revenue,National Rugby League (NRL),facebook,https://www.facebook.com/na
 leagues_revenue,National Rugby League (NRL),instagram,https://www.instagram.com/nationalrugbyleaguenrl,https://www.instagram.com/nrl,Wikidata
 leagues_revenue,National Rugby League (NRL),twitter,https://x.com/nationalrugbyleaguenrl,https://x.com/NRL,Wikidata
 leagues_revenue,National Rugby League (NRL),website,,https://account.nrl.com/,filled from Wikidata
-leagues_revenue,Kontinental Hockey League (KHL),facebook,https://www.facebook.com/kontinentalhockeyleaguekhl,https://www.facebook.com/KHL.en,Wikidata
-leagues_revenue,Kontinental Hockey League (KHL),instagram,https://www.instagram.com/kontinentalhockeyleaguekhl,https://www.instagram.com/khl,Wikidata
-leagues_revenue,Kontinental Hockey League (KHL),twitter,https://x.com/kontinentalhockeyleaguekhl,https://x.com/khl,Wikidata
-leagues_revenue,Kontinental Hockey League (KHL),website,,https://en.khl.ru/,filled from Wikidata
-leagues_revenue,Kontinental Hockey League (KHL),youtube,https://www.youtube.com/@kontinentalhockeyleaguekhl,https://www.youtube.com/@KHLofficialvideo,Wikidata
 leagues_revenue,Championnat de France de football de Ligue 2 (Ligue 2),FLAG,,,wikipedia page not found: Championnat de France de football de Ligue 2
 leagues_revenue,Championnat de France de rugby à XV (Top 14),FLAG,,,wikipedia page not found: Championnat de France de rugby à XV
 leagues_revenue,Scottish Premiership (SPFL),website,,https://spfl.co.uk/league/premiership,filled from Wikidata
@@ -4267,8 +4130,10 @@ leagues_revenue,Super League Greece,website,,https://www.slgr.gr/el/,filled from
 leagues_revenue,Super League Greece,youtube,https://www.youtube.com/@superleaguegreece,https://www.youtube.com/channel/UCxpjixPAcuyPU2tYwc47U6Q,Wikidata
 leagues_revenue,Deutsche Eishockey Liga (DEL),facebook,https://www.facebook.com/deutscheeishockeyligadel,https://www.facebook.com/PENNY.DEL,Wikidata
 leagues_revenue,Deutsche Eishockey Liga (DEL),instagram,https://www.instagram.com/deutscheeishockeyligadel,https://www.instagram.com/penny.del,Wikidata
+leagues_revenue,Deutsche Eishockey Liga (DEL),linkedin,,https://www.linkedin.com/company/penny-del,official homepage
 leagues_revenue,Deutsche Eishockey Liga (DEL),tiktok,https://www.tiktok.com/@deutscheeishockeyligadel,https://www.tiktok.com/@penny.del,Wikidata
 leagues_revenue,Deutsche Eishockey Liga (DEL),twitter,https://x.com/deutscheeishockeyligadel,https://x.com/deloffiziell,Wikidata
+leagues_revenue,Deutsche Eishockey Liga (DEL),website,,http://www.del.org/,filled from Wikidata
 leagues_revenue,Deutsche Eishockey Liga (DEL),youtube,https://www.youtube.com/@deutscheeishockeyligadel,https://www.youtube.com/channel/UCvXPupYUxWt5KeFgK1z0e3A,Wikidata
 leagues_revenue,United Rugby Championship,facebook,https://www.facebook.com/unitedrugbychampionship,https://www.facebook.com/urc,Wikidata
 leagues_revenue,United Rugby Championship,instagram,https://www.instagram.com/unitedrugbychampionship,https://www.instagram.com/urc,Wikidata
@@ -4326,9 +4191,12 @@ leagues_revenue,Handball-Bundesliga (HBL),tiktok,https://www.tiktok.com/@handbal
 leagues_revenue,Handball-Bundesliga (HBL),website,,https://www.opel-hbl.de,filled from Wikidata
 leagues_revenue,Handball-Bundesliga (HBL),youtube,https://www.youtube.com/@handballbundesligahbl,https://www.youtube.com/channel/UCx3lzRTmoNWCzyRaIooMz4g,Wikidata
 leagues_revenue,Categoría Primera A,facebook,https://www.facebook.com/categoraprimeraa,https://www.facebook.com/LigaBetPlayDimayor,Wikidata
+leagues_revenue,Categoría Primera A,instagram,https://www.instagram.com/categoraprimeraa,https://www.instagram.com/dimayoroficial,official homepage
+leagues_revenue,Categoría Primera A,tiktok,https://www.tiktok.com/@categoraprimeraa,https://www.tiktok.com/@dimayor_oficial,official homepage
 leagues_revenue,Categoría Primera A,twitter,https://x.com/categoraprimeraa,https://x.com/LigaBetPlayD,Wikidata
 leagues_revenue,Categoría Primera A,website,,https://dimayor.com.co/,filled from Wikidata
 leagues_revenue,Categoría Primera A,wikipedia,https://en.wikipedia.org/wiki/Categoría_Primera_A,https://en.wikipedia.org/wiki/Liga_DIMAYOR,wikipedia page renamed/redirected
+leagues_revenue,Categoría Primera A,youtube,https://www.youtube.com/@categoraprimeraa,https://www.youtube.com/@divisionmayor1379,official homepage
 leagues_revenue,Ligue Nationale de Basket Pro A (LNB Pro A),FLAG,,,wikipedia page not found: Ligue Nationale de Basket Pro A
 leagues_revenue,Mexican Baseball League (Liga Mexicana de Béisbol; LMB),facebook,https://www.facebook.com/mexicanbaseballleagueligamexicanadebisbollmb,https://www.facebook.com/LigaMexicanadeBeisbol,Wikidata
 leagues_revenue,Mexican Baseball League (Liga Mexicana de Béisbol; LMB),instagram,https://www.instagram.com/mexicanbaseballleagueligamexicanadebisbollmb,https://www.instagram.com/ligamexbeis,Wikidata
@@ -4339,7 +4207,6 @@ leagues_revenue,Liga I,website,,http://www.liga1.ro/,filled from Wikidata
 leagues_revenue,Chinese Professional Baseball League (CPBL),facebook,https://www.facebook.com/chineseprofessionalbaseballleaguecpbl,https://www.facebook.com/heartbaseball,Wikidata
 leagues_revenue,Chinese Professional Baseball League (CPBL),instagram,https://www.instagram.com/chineseprofessionalbaseballleaguecpbl,https://www.instagram.com/cpbl_official,Wikidata
 leagues_revenue,Chinese Professional Baseball League (CPBL),twitter,https://x.com/chineseprofessionalbaseballleaguecpbl,https://x.com/CPBL,Wikidata
-leagues_revenue,Chinese Professional Baseball League (CPBL),website,,https://en.cpbl.com.tw/,filled from Wikidata
 leagues_revenue,Chinese Professional Baseball League (CPBL),youtube,https://www.youtube.com/@chineseprofessionalbaseballleaguecpbl,https://www.youtube.com/@CPBL,Wikidata
 insurance,Travelers,instagram,https://www.instagram.com/travelers,https://www.instagram.com/travelersinsurance,Wikidata
 insurance,Travelers,linkedin,,https://www.linkedin.com/company/travelers,official homepage
@@ -4380,6 +4247,7 @@ sephora_brands,Benefit Cosmetics,website,,https://www.benefitcosmetics.com/,fill
 sephora_brands,Benefit Cosmetics,wikipedia,,https://en.wikipedia.org/wiki/Benefit_Cosmetics,"matched by name, confirmed on Wikidata"
 sephora_brands,Benefit Cosmetics,youtube,https://www.youtube.com/@BenefitBeauty,https://www.youtube.com/channel/UCJBwRJnyNLV8dEdF2fdIH-A,Wikidata
 sephora_brands,Bobbi Brown,instagram,https://www.instagram.com/bobbibrown,https://www.instagram.com/justbobbibrown,Wikidata
+sephora_brands,Bobbi Brown,twitter,https://x.com/bobbibrown,https://x.com/justbobbibrown,Wikidata
 sephora_brands,Bobbi Brown,website,,https://bobbibrowncosmetics.com,filled from Wikidata
 sephora_brands,Bobbi Brown,wikipedia,,https://en.wikipedia.org/wiki/Bobbi_Brown,"matched by name, confirmed on Wikidata"
 sephora_brands,Boy Smells,wikipedia,,https://en.wikipedia.org/wiki/Boy_Smells,"matched by name, confirmed on Wikidata"
@@ -4420,7 +4288,6 @@ sephora_brands,Givenchy,linkedin,,https://www.linkedin.com/company/givenchy,Wiki
 sephora_brands,Givenchy,website,,http://www.givenchy.com,filled from Wikidata
 sephora_brands,Givenchy,wikipedia,,https://en.wikipedia.org/wiki/Givenchy,"matched by name, confirmed on Wikidata"
 sephora_brands,Givenchy,youtube,https://www.youtube.com/@givenchy,https://www.youtube.com/channel/UCkR08W1bdCAuqFuuGzX9MOw,Wikidata
-sephora_brands,Glamnetic,wikipedia,,https://en.wikipedia.org/wiki/Glamnetic,"matched by name, confirmed on Wikidata"
 sephora_brands,Glossier,website,,https://www.glossier.com/,filled from Wikidata
 sephora_brands,Glossier,wikipedia,,https://en.wikipedia.org/wiki/Glossier,"matched by name, confirmed on Wikidata"
 sephora_brands,Glossier,youtube,https://www.youtube.com/@glossier,https://www.youtube.com/channel/UCg17mivnAaXprAdgCgpWNBg,Wikidata
@@ -4450,9 +4317,6 @@ sephora_brands,Kiehl's Since 1851,youtube,https://www.youtube.com/@kiehlssince18
 sephora_brands,KORA Organics,website,,https://koraorganics.com/,filled from Wikidata
 sephora_brands,KORA Organics,wikipedia,,https://en.wikipedia.org/wiki/KORA_Organics,"matched by name, confirmed on Wikidata"
 sephora_brands,KORA Organics,youtube,https://www.youtube.com/@koraorganics,https://www.youtube.com/user/KORAOrganics,official homepage
-sephora_brands,L'Occitane,facebook,https://www.facebook.com/loccitane,https://www.facebook.com/loccitaneusa,Wikidata
-sephora_brands,L'Occitane,twitter,https://x.com/loccitane,https://x.com/loccitaneusa,Wikidata
-sephora_brands,L'Occitane,website,,https://www.loccitane.com,filled from Wikidata
 sephora_brands,L'Occitane,wikipedia,,https://en.wikipedia.org/wiki/L'Occitane_en_Provence,"matched by name, confirmed on Wikidata"
 sephora_brands,L'Oréal Professionnel,facebook,https://www.facebook.com/loralprofessionnel,https://www.facebook.com/loreal,Wikidata
 sephora_brands,L'Oréal Professionnel,instagram,https://www.instagram.com/loralprofessionnel,https://www.instagram.com/loreal,Wikidata
@@ -4513,9 +4377,6 @@ sephora_brands,Sulwhasoo,instagram,https://www.instagram.com/sulwhasoo,https://w
 sephora_brands,Sulwhasoo,website,,https://www.sulwhasoo.com/,filled from Wikidata
 sephora_brands,Sulwhasoo,wikipedia,,https://en.wikipedia.org/wiki/Sulwhasoo,"matched by name, confirmed on Wikidata"
 sephora_brands,Sulwhasoo,youtube,https://www.youtube.com/@sulwhasoo,https://www.youtube.com/channel/UC3RaX8SIFWzjR00xUq0m0Ow,Wikidata
-sephora_brands,T3,instagram,https://www.instagram.com/t3,https://www.instagram.com/materialgrowth,official homepage
-sephora_brands,T3,linkedin,,https://www.linkedin.com/company/materialgrowth,official homepage
-sephora_brands,T3,website,,http://www.t-3.com/,filled from Wikidata
 sephora_brands,T3,wikipedia,,https://en.wikipedia.org/wiki/T3_(company),"matched by name, confirmed on Wikidata"
 sephora_brands,Urban Decay,facebook,https://www.facebook.com/UrbanDecay,https://www.facebook.com/UrbanDecayCosmetics,Wikidata
 sephora_brands,Urban Decay,website,,https://urbandecay.com,filled from Wikidata
@@ -4607,10 +4468,8 @@ ulta_brands,CoverGirl,youtube,https://www.youtube.com/@covergirl,https://www.you
 ulta_brands,Dermalogica,linkedin,,https://www.linkedin.com/company/dermalogica,official homepage
 ulta_brands,Dermalogica,website,,https://www.dermalogica.com/,filled from Wikidata
 ulta_brands,Dermalogica,wikipedia,,https://en.wikipedia.org/wiki/Dermalogica,"matched by name, confirmed on Wikidata"
-ulta_brands,DevaCurl,linkedin,,https://www.linkedin.com/company/devacurl,official homepage
 ulta_brands,DevaCurl,website,,https://www.devacurl.com/,filled from Wikidata
 ulta_brands,DevaCurl,wikipedia,,https://en.wikipedia.org/wiki/DevaCurl,"matched by name, confirmed on Wikidata"
-ulta_brands,DevaCurl,youtube,https://www.youtube.com/@devacurl,https://www.youtube.com/user/DevaCurl,official homepage
 ulta_brands,Dr. Squatch,linkedin,,https://www.linkedin.com/company/dr-squatch-soap-co-,official homepage
 ulta_brands,Dr. Squatch,twitter,https://x.com/drsquatch,https://x.com/drsquatchsoapco,official homepage
 ulta_brands,Dr. Squatch,website,,https://drsquatch.com,filled from Wikidata
@@ -4637,19 +4496,15 @@ ulta_brands,Eucerin,website,,https://www.eucerin.co.uk/,filled from Wikidata
 ulta_brands,Eucerin,wikipedia,,https://en.wikipedia.org/wiki/Eucerin,"matched by name, confirmed on Wikidata"
 ulta_brands,Eucerin,youtube,https://www.youtube.com/@eucerin,https://www.youtube.com/channel/UCHudNkUrJ38phtPyvJ-Td5A,official homepage
 ulta_brands,Fur,wikipedia,,https://en.wikipedia.org/wiki/Fur,"matched by name, confirmed on Wikidata"
-ulta_brands,Garnier,facebook,https://www.facebook.com/garnier,https://www.facebook.com/garnierusa,official homepage
-ulta_brands,Garnier,instagram,https://www.instagram.com/garnier,https://www.instagram.com/garnierusa,official homepage
-ulta_brands,Garnier,twitter,https://x.com/garnier,https://x.com/garnierUSA,Wikidata
+ulta_brands,Garnier,twitter,https://x.com/garnier,https://x.com/garnierUSA,official homepage
 ulta_brands,Garnier,website,,https://www.garnierusa.com/,filled from Wikidata
 ulta_brands,Garnier,wikipedia,,https://en.wikipedia.org/wiki/Garnier,"matched by name, confirmed on Wikidata"
-ulta_brands,Garnier,youtube,https://www.youtube.com/@garnier,https://www.youtube.com/user/GarnierUSA,official homepage
+ulta_brands,Garnier,youtube,https://www.youtube.com/@garnier,https://www.youtube.com/channel/UCsLeTR4lcYNaZvZlla6jFhQ,Wikidata
 ulta_brands,Givenchy,instagram,https://www.instagram.com/givenchy,https://www.instagram.com/givenchyofficial,Wikidata
 ulta_brands,Givenchy,linkedin,,https://www.linkedin.com/company/givenchy,Wikidata
 ulta_brands,Givenchy,website,,http://www.givenchy.com,filled from Wikidata
 ulta_brands,Givenchy,wikipedia,,https://en.wikipedia.org/wiki/Givenchy,"matched by name, confirmed on Wikidata"
 ulta_brands,Givenchy,youtube,https://www.youtube.com/@givenchy,https://www.youtube.com/channel/UCkR08W1bdCAuqFuuGzX9MOw,Wikidata
-ulta_brands,Glamnetic,wikipedia,,https://en.wikipedia.org/wiki/Glamnetic,"matched by name, confirmed on Wikidata"
-ulta_brands,Glamnetic x Fanatics Nail,wikipedia,,https://en.wikipedia.org/wiki/Glamnetic,"matched by name, confirmed on Wikidata"
 ulta_brands,goop,linkedin,,https://www.linkedin.com/company/goop-,Wikidata
 ulta_brands,goop,website,,https://goop.com/,filled from Wikidata
 ulta_brands,goop,wikipedia,,https://en.wikipedia.org/wiki/Goop_(company),"matched by name, confirmed on Wikidata"
@@ -4680,9 +4535,6 @@ ulta_brands,Kiehl's Since 1851,twitter,https://x.com/kiehlssince1851,https://x.c
 ulta_brands,Kiehl's Since 1851,website,,https://www.kiehls.com/,filled from Wikidata
 ulta_brands,Kiehl's Since 1851,wikipedia,,https://en.wikipedia.org/wiki/Kiehl's,"matched by name, confirmed on Wikidata"
 ulta_brands,Kiehl's Since 1851,youtube,https://www.youtube.com/@kiehlssince1851,https://www.youtube.com/channel/UCWP73lt_-I66f8N5QkbZDgw,Wikidata
-ulta_brands,L'Occitane,facebook,https://www.facebook.com/loccitane,https://www.facebook.com/loccitaneusa,Wikidata
-ulta_brands,L'Occitane,twitter,https://x.com/loccitane,https://x.com/loccitaneusa,Wikidata
-ulta_brands,L'Occitane,website,,https://www.loccitane.com,filled from Wikidata
 ulta_brands,L'Occitane,wikipedia,,https://en.wikipedia.org/wiki/L'Occitane_en_Provence,"matched by name, confirmed on Wikidata"
 ulta_brands,L'Oréal,facebook,https://www.facebook.com/loral,https://www.facebook.com/loreal,Wikidata
 ulta_brands,L'Oréal,instagram,https://www.instagram.com/loral,https://www.instagram.com/loreal,Wikidata
@@ -4745,13 +4597,13 @@ ulta_brands,Morphe,tiktok,https://www.tiktok.com/@morphe,https://www.tiktok.com/
 ulta_brands,Morphe,twitter,https://x.com/morphe,https://x.com/morphebrushes,Wikidata
 ulta_brands,Morphe,website,,https://www.morphe.com/,filled from Wikidata
 ulta_brands,Morphe,wikipedia,,https://en.wikipedia.org/wiki/Morphe_Cosmetics,"matched by name, confirmed on Wikidata"
+ulta_brands,Morphe,youtube,https://www.youtube.com/@morphe,https://www.youtube.com/channel/UC2xzcSVv3Tculr8Znpzc5Rg,official homepage
 ulta_brands,Nails Inc.,facebook,https://www.facebook.com/nailsinc,https://www.facebook.com/nailsincLondon,official homepage
 ulta_brands,Nails Inc.,tiktok,https://www.tiktok.com/@nailsinc,https://www.tiktok.com/@nailsinclondon,official homepage
 ulta_brands,Nails Inc.,website,,https://nailsinc.com/,filled from Wikidata
 ulta_brands,Nails Inc.,wikipedia,,https://en.wikipedia.org/wiki/Nails_Inc.,"matched by name, confirmed on Wikidata"
 ulta_brands,Nails Inc.,youtube,https://www.youtube.com/@nailsinc,https://www.youtube.com/user/nailsincLondon,official homepage
 ulta_brands,Nature's Bounty,facebook,https://www.facebook.com/naturesbounty,https://www.facebook.com/NaturesBountyUK,Wikidata
-ulta_brands,Nature's Bounty,linkedin,,https://www.linkedin.com/company/nestle-health-science,official homepage
 ulta_brands,Nature's Bounty,website,,https://www.bountifulcompany.com/,filled from Wikidata
 ulta_brands,Nature's Bounty,wikipedia,,https://en.wikipedia.org/wiki/The_Bountiful_Company,"matched by name, confirmed on Wikidata"
 ulta_brands,Neal's Yard Remedies,facebook,https://www.facebook.com/nealsyardremedies,https://www.facebook.com/NealsYardRemediesOfficial,official homepage
@@ -4846,9 +4698,6 @@ ulta_brands,Stila,twitter,https://x.com/stila,https://x.com/stilacosmetics,Wikid
 ulta_brands,Stila,website,,https://www.stilacosmetics.com/,filled from Wikidata
 ulta_brands,Stila,wikipedia,,https://en.wikipedia.org/wiki/Stila,"matched by name, confirmed on Wikidata"
 ulta_brands,Stila,youtube,https://www.youtube.com/@stila,https://www.youtube.com/channel/UCxpo7DZaZN1f39WiWbetDRw,Wikidata
-ulta_brands,T3,instagram,https://www.instagram.com/t3,https://www.instagram.com/materialgrowth,official homepage
-ulta_brands,T3,linkedin,,https://www.linkedin.com/company/materialgrowth,official homepage
-ulta_brands,T3,website,,http://www.t-3.com/,filled from Wikidata
 ulta_brands,T3,wikipedia,,https://en.wikipedia.org/wiki/T3_(company),"matched by name, confirmed on Wikidata"
 ulta_brands,Tangle Teezer,wikipedia,,https://en.wikipedia.org/wiki/Tangle_Teezer,"matched by name, confirmed on Wikidata"
 ulta_brands,TheraBreath,website,,https://www.therabreath.com/,filled from Wikidata

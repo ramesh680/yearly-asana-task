@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-01T10:33:24+00:00",
+ "generated": "2026-12-01T21:11:40+00:00",
  "stats": {
   "best_hospitals:usnews": {
    "rows": 20,
@@ -13,12 +13,12 @@
   },
   "best_colleges": {
    "rows": 100,
-   "changed": 97,
+   "changed": 98,
    "flags": 0
   },
   "premier_league": {
    "rows": 17,
-   "changed": 17,
+   "changed": 14,
    "flags": 0
   },
   "saudi_pro_league": {
@@ -28,7 +28,7 @@
   },
   "twitch_streamers": {
    "rows": 100,
-   "changed": 44,
+   "changed": 46,
    "flags": 1
   },
   "wnba_teams": {
@@ -43,13 +43,13 @@
   },
   "nfl_teams": {
    "rows": 32,
-   "changed": 31,
+   "changed": 30,
    "flags": 0
   },
   "racquet_sports": {
    "rows": 33,
    "changed": 11,
-   "flags": 3
+   "flags": 4
   },
   "golf_tours": {
    "rows": 16,
@@ -63,12 +63,12 @@
   },
   "nhl_teams": {
    "rows": 32,
-   "changed": 27,
+   "changed": 23,
    "flags": 0
   },
   "mls_teams": {
    "rows": 30,
-   "changed": 30,
+   "changed": 29,
    "flags": 0
   },
   "nwsl_teams": {
@@ -88,7 +88,7 @@
   },
   "brasileirao": {
    "rows": 20,
-   "changed": 20,
+   "changed": 19,
    "flags": 0
   },
   "bundesliga": {
@@ -103,27 +103,27 @@
   },
   "serie_a": {
    "rows": 20,
-   "changed": 20,
+   "changed": 17,
    "flags": 0
   },
   "ligue1": {
    "rows": 18,
-   "changed": 18,
+   "changed": 14,
    "flags": 0
   },
   "sp500": {
    "rows": 503,
-   "changed": 480,
+   "changed": 472,
    "flags": 20
   },
   "combat_sports": {
    "rows": 22,
-   "changed": 8,
+   "changed": 7,
    "flags": 0
   },
   "sporting_events": {
    "rows": 30,
-   "changed": 24,
+   "changed": 22,
    "flags": 2
   },
   "streaming_services": {
@@ -138,12 +138,12 @@
   },
   "vg_platforms": {
    "rows": 30,
-   "changed": 19,
+   "changed": 17,
    "flags": 0
   },
   "vg_publishers": {
    "rows": 35,
-   "changed": 33,
+   "changed": 32,
    "flags": 0
   },
   "cpg_brands": {
@@ -153,7 +153,7 @@
   },
   "leagues_revenue": {
    "rows": 50,
-   "changed": 42,
+   "changed": 40,
    "flags": 8
   },
   "insurance": {
@@ -163,12 +163,12 @@
   },
   "sephora_brands": {
    "rows": 347,
-   "changed": 52,
+   "changed": 51,
    "flags": 0
   },
   "ulta_brands": {
    "rows": 1046,
-   "changed": 98,
+   "changed": 96,
    "flags": 0
   }
  },
@@ -275,7 +275,6 @@
     },
     "carnegiemellonuniversity": {
      "name": "Carnegie Mellon University",
-     "youtube": "https://www.youtube.com/channel/UCf-COwmdNelXvbj-KaMCuLw",
      "linkedin": "https://www.linkedin.com/company/carnegie-mellon-university"
     },
     "universityofmichiganannarbor": {
@@ -313,6 +312,7 @@
     "universityofnorthcarolinaatchapelhill": {
      "name": "University of North Carolina at Chapel Hill",
      "youtube": "https://www.youtube.com/channel/UCP36jc1waljKyZ43tNCq29g",
+     "tiktok": "https://www.tiktok.com/@uncchapelhill",
      "linkedin": "https://www.linkedin.com/company/university-of-north-carolina-at-chapel-hill"
     },
     "universityofvirginia": {
@@ -377,7 +377,6 @@
      "facebook": "https://www.facebook.com/illinois.edu",
      "twitter": "https://x.com/Illinois_Alma",
      "youtube": "https://www.youtube.com/channel/UCzq2rnoZ4iC-30wYZkqRrGw",
-     "tiktok": "https://www.tiktok.com/@uofillinois",
      "linkedin": "https://www.linkedin.com/company/university-of-illinois-urbana-champaign"
     },
     "universityofwisconsinmadison": {
@@ -479,6 +478,10 @@
     "williammary": {
      "name": "William & Mary",
      "instagram": "https://www.instagram.com/william_and_mary"
+    },
+    "universityofcaliforniamerced": {
+     "name": "University of California, Merced",
+     "linkedin": "https://www.linkedin.com/school/university-of-california-merced"
     },
     "georgewashingtonuniversity": {
      "name": "George Washington University",
@@ -647,8 +650,7 @@
     },
     "marquetteuniversity": {
      "name": "Marquette University",
-     "youtube": "https://www.youtube.com/channel/UCLLx3pX4MYMQ97BrMAUV6Vw",
-     "linkedin": "https://www.linkedin.com/company/marquetteu"
+     "linkedin": "https://www.linkedin.com/company/7160"
     },
     "rochesterinstituteoftechnology": {
      "name": "Rochester Institute of Technology",
@@ -857,9 +859,7 @@
     },
     "baylorstlukesmedicalcenter": {
      "name": "Baylor St. Luke's Medical Center",
-     "website": "http://www.chistlukeshealth.org/",
-     "youtube": "https://www.youtube.com/@commonspirit",
-     "linkedin": "https://www.linkedin.com/company/commonspirithealth"
+     "website": "http://www.chistlukeshealth.org/"
     }
    }
   },
@@ -964,10 +964,7 @@
     },
     "cruzeiro": {
      "name": "Cruzeiro",
-     "wikipedia": "https://en.wikipedia.org/wiki/Cruzeiro_EC",
-     "website": "https://www.cruzeiro.com.br/",
-     "facebook": "https://www.facebook.com/cruzeirooficial",
-     "youtube": "https://www.youtube.com/channel/UCqifkpdmE1z3VhfQoJzwpJQ"
+     "wikipedia": "https://en.wikipedia.org/wiki/Cruzeiro_EC"
     },
     "fluminense": {
      "name": "Fluminense",
@@ -1005,17 +1002,9 @@
      "youtube": "https://www.youtube.com/channel/UCqRraVICLr0asn90cAvkIZQ",
      "linkedin": "https://www.linkedin.com/company/sccorinthians"
     },
-    "fortaleza": {
-     "name": "Fortaleza",
-     "website": "https://fortaleza1918.com.br/",
-     "facebook": "https://www.facebook.com/FortalezaEC",
-     "instagram": "https://www.instagram.com/fortalezaec",
-     "twitter": "https://x.com/fortalezaec",
-     "youtube": "https://www.youtube.com/user/siteoficialfortaleza"
-    },
     "bahia": {
      "name": "Bahia",
-     "website": "https://www.esporteclubebahia.com.br/",
+     "website": "https://esporteclubebahia.com.br/",
      "facebook": "https://www.facebook.com/ecbahia",
      "instagram": "https://www.instagram.com/ecbahia",
      "twitter": "https://x.com/ECBahia",
@@ -1064,7 +1053,7 @@
     },
     "juventude": {
      "name": "Juventude",
-     "website": "http://www.juventude.com.br",
+     "website": "https://www.juventude.com.br/",
      "instagram": "https://www.instagram.com/ecjuventude",
      "twitter": "https://x.com/ECJuventude",
      "youtube": "https://www.youtube.com/@juventube1913",
@@ -1273,7 +1262,9 @@
     },
     "judo": {
      "name": "Judo",
-     "instagram": "https://www.instagram.com/judogallery"
+     "instagram": "https://www.instagram.com/judogallery",
+     "tiktok": "https://www.tiktok.com/@judogallery",
+     "linkedin": "https://www.linkedin.com/company/international-judo-federation"
     },
     "karate": {
      "name": "Karate",
@@ -1296,14 +1287,6 @@
      "instagram": "https://www.instagram.com/ifmaofficial",
      "twitter": "https://x.com/ifma_muaythai",
      "youtube": "https://www.youtube.com/channel/UCJfoE7xvY5TSee7WOh2sMbw"
-    },
-    "kickboxing": {
-     "name": "Kickboxing",
-     "facebook": "https://www.facebook.com/world.kickboxing.federation",
-     "instagram": "https://www.instagram.com/wako.kickboxing.official",
-     "twitter": "https://x.com/kickboxing_wako",
-     "youtube": "https://www.youtube.com/c/WAKOKickboxing",
-     "tiktok": "https://www.tiktok.com/@wako.kickboxing"
     },
     "fencing": {
      "name": "Fencing",
@@ -1587,13 +1570,11 @@
     },
     "huggies": {
      "name": "Huggies",
-     "website": "https://www.huggies.com/",
-     "youtube": "https://www.youtube.com/user/hughuggies"
+     "website": "https://www.huggies.com/"
     },
     "kleenex": {
      "name": "Kleenex",
-     "website": "https://www.kleenex.com/",
-     "youtube": "https://www.youtube.com/user/kleenex"
+     "website": "https://www.kleenex.com/en-us/"
     },
     "redbull": {
      "name": "Red Bull",
@@ -1602,14 +1583,15 @@
     },
     "chobani": {
      "name": "Chobani",
-     "website": "https://www.chobani.com/",
+     "website": "https://chobani.com/",
      "youtube": "https://www.youtube.com/channel/UCRgbKT-Ukvus3jUMxq3_nDQ"
     },
     "nutella": {
      "name": "Nutella",
      "website": "https://www.nutella.com",
      "facebook": "https://www.facebook.com/nutellausa",
-     "twitter": "https://x.com/NutellaUSA"
+     "twitter": "https://x.com/NutellaUSA",
+     "tiktok": "https://www.tiktok.com/@nutella_us"
     }
    }
   },
@@ -1633,8 +1615,7 @@
      "facebook": "https://www.facebook.com/LIVGolfInv",
      "instagram": "https://www.instagram.com/livgolfinv",
      "twitter": "https://x.com/LIVGolfInv",
-     "youtube": "https://www.youtube.com/channel/UCuC-Is0pVH9RudfZJw-LSmw",
-     "tiktok": "https://www.tiktok.com/@livgolfleague"
+     "youtube": "https://www.youtube.com/channel/UCuC-Is0pVH9RudfZJw-LSmw"
     },
     "pgatourchampions": {
      "name": "PGA Tour Champions",
@@ -2038,12 +2019,6 @@
      "tiktok": "https://www.tiktok.com/@milb",
      "linkedin": "https://www.linkedin.com/company/minorleaguebaseball"
     },
-    "euroleague": {
-     "name": "EuroLeague",
-     "website": "https://www.euroleaguebasketball.net/euroleague",
-     "facebook": "https://www.facebook.com/TheEuroleague",
-     "youtube": "https://www.youtube.com/channel/UCGr3nR_XH9r6E5b09ZJAT9w"
-    },
     "eredivisie": {
      "name": "Eredivisie",
      "website": "https://eredivisie.nl/",
@@ -2064,14 +2039,6 @@
      "facebook": "https://www.facebook.com/nrl",
      "instagram": "https://www.instagram.com/nrl",
      "twitter": "https://x.com/NRL"
-    },
-    "kontinentalhockeyleaguekhl": {
-     "name": "Kontinental Hockey League (KHL)",
-     "website": "https://en.khl.ru/",
-     "facebook": "https://www.facebook.com/KHL.en",
-     "instagram": "https://www.instagram.com/khl",
-     "twitter": "https://x.com/khl",
-     "youtube": "https://www.youtube.com/@KHLofficialvideo"
     },
     "scottishpremiershipspfl": {
      "name": "Scottish Premiership (SPFL)",
@@ -2140,11 +2107,13 @@
     },
     "deutscheeishockeyligadel": {
      "name": "Deutsche Eishockey Liga (DEL)",
+     "website": "http://www.del.org/",
      "facebook": "https://www.facebook.com/PENNY.DEL",
      "instagram": "https://www.instagram.com/penny.del",
      "twitter": "https://x.com/deloffiziell",
      "youtube": "https://www.youtube.com/channel/UCvXPupYUxWt5KeFgK1z0e3A",
-     "tiktok": "https://www.tiktok.com/@penny.del"
+     "tiktok": "https://www.tiktok.com/@penny.del",
+     "linkedin": "https://www.linkedin.com/company/penny-del"
     },
     "unitedrugbychampionship": {
      "name": "United Rugby Championship",
@@ -2237,7 +2206,10 @@
      "wikipedia": "https://en.wikipedia.org/wiki/Liga_DIMAYOR",
      "website": "https://dimayor.com.co/",
      "facebook": "https://www.facebook.com/LigaBetPlayDimayor",
-     "twitter": "https://x.com/LigaBetPlayD"
+     "instagram": "https://www.instagram.com/dimayoroficial",
+     "twitter": "https://x.com/LigaBetPlayD",
+     "youtube": "https://www.youtube.com/@divisionmayor1379",
+     "tiktok": "https://www.tiktok.com/@dimayor_oficial"
     },
     "mexicanbaseballleagueligamexicanadebisbollmb": {
      "name": "Mexican Baseball League (Liga Mexicana de Béisbol; LMB)",
@@ -2253,7 +2225,6 @@
     },
     "chineseprofessionalbaseballleaguecpbl": {
      "name": "Chinese Professional Baseball League (CPBL)",
-     "website": "https://en.cpbl.com.tw/",
      "facebook": "https://www.facebook.com/heartbaseball",
      "instagram": "https://www.instagram.com/cpbl_official",
      "twitter": "https://x.com/CPBL",
@@ -2291,12 +2262,6 @@
      "youtube": "https://www.youtube.com/channel/UCHy548EHHX9f-ETJlm18Jiw",
      "twitch": "https://www.twitch.tv/asmonaco"
     },
-    "ogcnice": {
-     "name": "OGC Nice",
-     "website": "https://www.ogcnice.com",
-     "youtube": "https://www.youtube.com/channel/UCAvm8jHWe-8K2kZK-7ynIHA",
-     "linkedin": "https://www.linkedin.com/company/ogcnice"
-    },
     "lilleosc": {
      "name": "Lille OSC",
      "website": "https://losc.fr",
@@ -2313,12 +2278,6 @@
      "twitter": "https://x.com/OL",
      "tiktok": "https://www.tiktok.com/@ol_officiel",
      "linkedin": "https://www.linkedin.com/company/olympique-lyonnais-groupe"
-    },
-    "rclens": {
-     "name": "RC Lens",
-     "website": "https://www.rclens.fr",
-     "youtube": "https://www.youtube.com/channel/UCE-f1Taamum6q2S-Ve4koSw",
-     "linkedin": "https://www.linkedin.com/company/racingclubdelens"
     },
     "stadebrestois29": {
      "name": "Stade Brestois 29",
@@ -2344,14 +2303,6 @@
      "youtube": "https://www.youtube.com/channel/UCYXs6c0q6Fdlltd5SyrQnjw",
      "linkedin": "https://www.linkedin.com/company/toulousefc"
     },
-    "ajauxerre": {
-     "name": "AJ Auxerre",
-     "website": "https://www.aja.fr",
-     "facebook": "https://www.facebook.com/ajaofficiel",
-     "instagram": "https://www.instagram.com/aja",
-     "twitter": "https://x.com/AJA",
-     "youtube": "https://www.youtube.com/channel/UCSbKMu2GkvGa5-_K90SciAw"
-    },
     "staderennaisfc": {
      "name": "Stade Rennais FC",
      "wikipedia": "https://en.wikipedia.org/wiki/Stade_Rennais_FC",
@@ -2361,11 +2312,6 @@
      "youtube": "https://www.youtube.com/c/staderennaisfcofficiel",
      "linkedin": "https://www.linkedin.com/company/staderennaisfc",
      "twitch": "https://www.twitch.tv/srfc_officiel"
-    },
-    "fcnantes": {
-     "name": "FC Nantes",
-     "website": "https://www.fcnantes.com",
-     "youtube": "https://www.youtube.com/channel/UC4sn_Eq3_g9Al4JhdYysj0g"
     },
     "angerssco": {
      "name": "Angers SCO",
@@ -2482,6 +2428,7 @@
     },
     "scrantonwilkesbarrerailriders": {
      "name": "Scranton/Wilkes-Barre RailRiders",
+     "wikipedia": "https://en.wikipedia.org/wiki/Scranton/Wilkes-Barre_Highlanders",
      "facebook": "https://www.facebook.com/swbrailriders",
      "instagram": "https://www.instagram.com/swbrailriders",
      "twitter": "https://x.com/swbrailriders"
@@ -2848,7 +2795,8 @@
      "name": "Orlando City SC",
      "website": "https://www.orlandocitysc.com",
      "youtube": "https://www.youtube.com/channel/UCrCHG9q2F2U57_QSEKHWvIQ",
-     "tiktok": "https://www.tiktok.com/@orlandocity"
+     "tiktok": "https://www.tiktok.com/@orlandocity",
+     "linkedin": "https://www.linkedin.com/company/orlando-city-soccer"
     },
     "philadelphiaunion": {
      "name": "Philadelphia Union",
@@ -2891,15 +2839,6 @@
      "name": "LA Galaxy",
      "website": "https://www.lagalaxy.com",
      "youtube": "https://www.youtube.com/user/TheLAGalaxy"
-    },
-    "losangelesfc": {
-     "name": "Los Angeles FC",
-     "website": "https://www.lafc.com/",
-     "facebook": "https://www.facebook.com/LAFC",
-     "instagram": "https://www.instagram.com/lafc",
-     "twitter": "https://x.com/LAFC",
-     "youtube": "https://www.youtube.com/@LAFC",
-     "tiktok": "https://www.tiktok.com/@lafc"
     },
     "minnesotaunitedfc": {
      "name": "Minnesota United FC",
@@ -2965,7 +2904,8 @@
      "facebook": "https://www.facebook.com/whitecapsfc",
      "instagram": "https://www.instagram.com/whitecapsfc",
      "twitter": "https://x.com/whitecapsfc",
-     "youtube": "https://www.youtube.com/channel/UCJ_qxVONy87ISlB2sYwIlvA"
+     "youtube": "https://www.youtube.com/channel/UCJ_qxVONy87ISlB2sYwIlvA",
+     "tiktok": "https://www.tiktok.com/@whitecapsfc"
     }
    }
   },
@@ -2994,8 +2934,7 @@
      "name": "24 Hours of Le Mans",
      "website": "https://www.24h-lemans.com/",
      "facebook": "https://www.facebook.com/24heuresdumans",
-     "twitter": "https://x.com/24heuresdumans",
-     "youtube": "https://www.youtube.com/channel/UCcidF1lygZPegIz7kgX8COw",
+     "youtube": "https://www.youtube.com/@24heuresdumans",
      "tiktok": "https://www.tiktok.com/@24heuresdumans"
     },
     "worldrallychampionship": {
@@ -3217,10 +3156,6 @@
      "facebook": "https://www.facebook.com/clevelandbrowns",
      "linkedin": "https://www.linkedin.com/company/cleveland-browns"
     },
-    "pittsburghsteelers": {
-     "name": "Pittsburgh Steelers",
-     "youtube": "https://www.youtube.com/channel/UChaRXjMDs4ppKfnTPE6Z89w"
-    },
     "houstontexans": {
      "name": "Houston Texans",
      "youtube": "https://www.youtube.com/channel/UCa_FcpOBe8G6VAR18RYS-aA"
@@ -3366,12 +3301,6 @@
      "twitter": "https://x.com/FlaPanthers",
      "youtube": "https://www.youtube.com/channel/UCSSc4wVk6telelb58RrLYdg"
     },
-    "montrealcanadiens": {
-     "name": "Montreal Canadiens",
-     "instagram": "https://www.instagram.com/canadiensmtl",
-     "twitter": "https://x.com/CanadiensMTL",
-     "youtube": "https://www.youtube.com/channel/UCy8mtXf-Lxkyl6I6HMAq6-g"
-    },
     "ottawasenators": {
      "name": "Ottawa Senators",
      "instagram": "https://www.instagram.com/senators",
@@ -3400,25 +3329,10 @@
      "instagram": "https://www.instagram.com/bluejacketsnhl",
      "twitter": "https://x.com/BlueJacketsNHL"
     },
-    "newjerseydevils": {
-     "name": "New Jersey Devils",
-     "twitter": "https://x.com/NJDevils"
-    },
     "newyorkislanders": {
      "name": "New York Islanders",
      "instagram": "https://www.instagram.com/ny_islanders",
      "twitter": "https://x.com/NYIslanders"
-    },
-    "newyorkrangers": {
-     "name": "New York Rangers",
-     "facebook": "https://www.facebook.com/nyrangers",
-     "instagram": "https://www.instagram.com/nyrangers",
-     "twitter": "https://x.com/NYRangers",
-     "youtube": "https://www.youtube.com/channel/UCXlX2t7ziIJpZQWZcrHGnow"
-    },
-    "philadelphiaflyers": {
-     "name": "Philadelphia Flyers",
-     "twitter": "https://x.com/NHLFlyers"
     },
     "pittsburghpenguins": {
      "name": "Pittsburgh Penguins",
@@ -3617,25 +3531,20 @@
   },
   "premier_league": {
    "rows": {
-    "manchestercity": {
-     "name": "Manchester City",
-     "youtube": "https://www.youtube.com/channel/UCkzCjdRMrW2vXLx8mvPVLdQ",
-     "linkedin": "https://www.linkedin.com/company/manchester-city-football-club"
-    },
     "arsenal": {
      "name": "Arsenal",
      "youtube": "https://www.youtube.com/channel/UCpryVRk_VDudG8SHXgWcG0w",
      "linkedin": "https://www.linkedin.com/company/1967036",
      "twitch": "https://www.twitch.tv/arsenalofficial"
     },
+    "manchestercity": {
+     "name": "Manchester City",
+     "youtube": "https://www.youtube.com/channel/UCkzCjdRMrW2vXLx8mvPVLdQ",
+     "linkedin": "https://www.linkedin.com/company/manchester-city-football-club"
+    },
     "brightonhovealbion": {
      "name": "Brighton & Hove Albion",
      "youtube": "https://www.youtube.com/channel/UCf-cpC9WAdOsas19JHipukA"
-    },
-    "chelsea": {
-     "name": "Chelsea",
-     "youtube": "https://www.youtube.com/channel/UCU2PacFf99vhb3hNiYDmxww",
-     "linkedin": "https://www.linkedin.com/company/chelsea-football-club"
     },
     "liverpool": {
      "name": "Liverpool",
@@ -3643,44 +3552,43 @@
      "tiktok": "https://www.tiktok.com/@liverpoolfc",
      "linkedin": "https://www.linkedin.com/company/liverpool-football-club"
     },
+    "bournemouth": {
+     "name": "Bournemouth",
+     "website": "http://www.bfc-poppies.co.uk/",
+     "twitch": "https://www.twitch.tv/new886today"
+    },
     "brentford": {
      "name": "Brentford",
      "facebook": "https://www.facebook.com/brentfordfootballclub1889",
      "youtube": "https://www.youtube.com/channel/UCAalMUm3LIf504ItA3rqfug",
      "linkedin": "https://www.linkedin.com/company/brentford-football-club"
     },
-    "bournemouth": {
-     "name": "Bournemouth",
-     "website": "http://www.bfc-poppies.co.uk/",
-     "twitch": "https://www.twitch.tv/new886today"
-    },
-    "tottenhamhotspur": {
-     "name": "Tottenham Hotspur",
-     "youtube": "https://www.youtube.com/channel/UCEg25rdRZXg32iwai6N6l0w",
-     "linkedin": "https://www.linkedin.com/company/tottenham-hotspur-ltd",
-     "twitch": "https://www.twitch.tv/tottenhamhotspur"
-    },
-    "astonvilla": {
-     "name": "Aston Villa",
-     "facebook": "https://www.facebook.com/astonvilla",
-     "instagram": "https://www.instagram.com/astonvilla",
-     "youtube": "https://www.youtube.com/channel/UCICNP0mvtr0prFwGUQIABfQ",
-     "tiktok": "https://www.tiktok.com/@astonvilla",
-     "linkedin": "https://www.linkedin.com/company/aston-villa-football-club"
+    "leedsunited": {
+     "name": "Leeds United",
+     "youtube": "https://www.youtube.com/channel/UCyQcJHDN4uYfPa1DHzKVSnw",
+     "tiktok": "https://www.tiktok.com/@leedsunited"
     },
     "hullcity": {
      "name": "Hull City",
      "wikipedia": "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
      "website": "https://www.wearehullcity.co.uk/"
     },
-    "leedsunited": {
-     "name": "Leeds United",
-     "youtube": "https://www.youtube.com/channel/UCyQcJHDN4uYfPa1DHzKVSnw",
-     "tiktok": "https://www.tiktok.com/@leedsunited"
+    "everton": {
+     "name": "Everton",
+     "youtube": "https://www.youtube.com/channel/UCtK4QAczAN2mt2ow_jlGinQ"
     },
-    "newcastleunited": {
-     "name": "Newcastle United",
-     "youtube": "https://www.youtube.com/channel/UCywGl_BPp9QhD0uAcP2HsJw"
+    "chelsea": {
+     "name": "Chelsea",
+     "youtube": "https://www.youtube.com/channel/UCU2PacFf99vhb3hNiYDmxww",
+     "linkedin": "https://www.linkedin.com/company/chelsea-football-club"
+    },
+    "astonvilla": {
+     "name": "Aston Villa",
+     "linkedin": "https://www.linkedin.com/company/aston-villa-football-club"
+    },
+    "nottinghamforest": {
+     "name": "Nottingham Forest",
+     "tiktok": "https://www.tiktok.com/@officialnffc"
     },
     "ipswichtown": {
      "name": "Ipswich Town",
@@ -3690,15 +3598,6 @@
      "youtube": "https://www.youtube.com/channel/UCjNwxJec96lMWgCXjEDhXgQ",
      "linkedin": "https://www.linkedin.com/company/ipswich-town-fc"
     },
-    "everton": {
-     "name": "Everton",
-     "youtube": "https://www.youtube.com/channel/UCtK4QAczAN2mt2ow_jlGinQ"
-    },
-    "fulham": {
-     "name": "Fulham",
-     "youtube": "https://www.youtube.com/channel/UC2VLfz92cTT8jHIFOecC-LA",
-     "linkedin": "https://www.linkedin.com/company/fulham-fc"
-    },
     "coventrycity": {
      "name": "Coventry City",
      "website": "https://www.ccfc.co.uk/",
@@ -3706,11 +3605,6 @@
      "instagram": "https://www.instagram.com/coventrycityfcofficial",
      "twitter": "https://x.com/Coventry_City",
      "youtube": "https://www.youtube.com/channel/UCch_NWdo3JWKngAyO9XlycA"
-    },
-    "manchesterunited": {
-     "name": "Manchester United",
-     "youtube": "https://www.youtube.com/channel/UC6yW44UGJJBvYTlfC7CRg2Q",
-     "linkedin": "https://www.linkedin.com/company/manchester-united"
     }
    }
   },
@@ -3733,8 +3627,7 @@
     },
     "padel": {
      "name": "Padel",
-     "wikipedia": "https://en.wikipedia.org/wiki/Padel",
-     "linkedin": "https://www.linkedin.com/company/fip-international-padel-federation"
+     "wikipedia": "https://en.wikipedia.org/wiki/Padel"
     },
     "racquetball": {
      "name": "Racquetball",
@@ -3887,7 +3780,8 @@
      "name": "Bobbi Brown",
      "wikipedia": "https://en.wikipedia.org/wiki/Bobbi_Brown",
      "website": "https://bobbibrowncosmetics.com",
-     "instagram": "https://www.instagram.com/justbobbibrown"
+     "instagram": "https://www.instagram.com/justbobbibrown",
+     "twitter": "https://x.com/justbobbibrown"
     },
     "boysmells": {
      "name": "Boy Smells",
@@ -3963,10 +3857,6 @@
      "youtube": "https://www.youtube.com/channel/UCkR08W1bdCAuqFuuGzX9MOw",
      "linkedin": "https://www.linkedin.com/company/givenchy"
     },
-    "glamnetic": {
-     "name": "Glamnetic",
-     "wikipedia": "https://en.wikipedia.org/wiki/Glamnetic"
-    },
     "glossier": {
      "name": "Glossier",
      "wikipedia": "https://en.wikipedia.org/wiki/Glossier",
@@ -4022,10 +3912,7 @@
     },
     "loccitane": {
      "name": "L'Occitane",
-     "wikipedia": "https://en.wikipedia.org/wiki/L'Occitane_en_Provence",
-     "website": "https://www.loccitane.com",
-     "facebook": "https://www.facebook.com/loccitaneusa",
-     "twitter": "https://x.com/loccitaneusa"
+     "wikipedia": "https://en.wikipedia.org/wiki/L'Occitane_en_Provence"
     },
     "loralprofessionnel": {
      "name": "L'Oréal Professionnel",
@@ -4154,10 +4041,7 @@
     },
     "t3": {
      "name": "T3",
-     "wikipedia": "https://en.wikipedia.org/wiki/T3_(company)",
-     "website": "http://www.t-3.com/",
-     "instagram": "https://www.instagram.com/materialgrowth",
-     "linkedin": "https://www.linkedin.com/company/materialgrowth"
+     "wikipedia": "https://en.wikipedia.org/wiki/T3_(company)"
     },
     "urbandecay": {
      "name": "Urban Decay",
@@ -4176,38 +4060,6 @@
   },
   "serie_a": {
    "rows": {
-    "atalanta": {
-     "name": "Atalanta",
-     "website": "https://www.atalanta.it",
-     "facebook": "https://www.facebook.com/atalantabc",
-     "instagram": "https://www.instagram.com/atalantabc",
-     "twitter": "https://x.com/Atalanta_BC",
-     "youtube": "https://www.youtube.com/channel/UC0R-isVeRhMDe3vFTWP5Spg",
-     "tiktok": "https://www.tiktok.com/@atalanta_bc",
-     "linkedin": "https://www.linkedin.com/company/atalantabc"
-    },
-    "bologna": {
-     "name": "Bologna",
-     "website": "https://www.bolognafc.it",
-     "facebook": "https://www.facebook.com/bfc1909official",
-     "instagram": "https://www.instagram.com/bolognafc1909",
-     "twitter": "https://x.com/BfcOfficialPage",
-     "youtube": "https://www.youtube.com/channel/UCaUywe79ysewBvPXljIZ__w",
-     "tiktok": "https://www.tiktok.com/@bolognafootballclub",
-     "linkedin": "https://www.linkedin.com/company/bologna-f-c-1909-s-p-a-",
-     "twitch": "https://www.twitch.tv/bolognaesports"
-    },
-    "cagliari": {
-     "name": "Cagliari",
-     "website": "https://cagliaricalcio.com",
-     "facebook": "https://www.facebook.com/cagliaricalcio",
-     "instagram": "https://www.instagram.com/cagliaricalcio",
-     "twitter": "https://x.com/CagliariCalcio",
-     "youtube": "https://www.youtube.com/channel/UCKPvGWyCL62gKy-i_Fz_CJA",
-     "tiktok": "https://www.tiktok.com/@cagliaricalcio",
-     "linkedin": "https://www.linkedin.com/company/cagliari-calcio",
-     "twitch": "https://www.twitch.tv/cagliaricalcio"
-    },
     "como": {
      "name": "Como",
      "website": "https://comofootball.com",
@@ -4323,7 +4175,9 @@
      "instagram": "https://www.instagram.com/pisasportingclub",
      "twitter": "https://x.com/PisaSC",
      "youtube": "https://www.youtube.com/channel/UCsx5PLguyc68a_PoIwWJCEg",
-     "tiktok": "https://www.tiktok.com/@pisasportingclub"
+     "tiktok": "https://www.tiktok.com/@pisasportingclub",
+     "linkedin": "https://www.linkedin.com/company/pisa-sporting-club-1909",
+     "twitch": "https://www.twitch.tv/pisasportingclub"
     },
     "roma": {
      "name": "Roma",
@@ -4590,9 +4444,7 @@
     "ametek": {
      "name": "Ametek",
      "website": "https://www.ametek.com/",
-     "facebook": "https://www.facebook.com/AMETEKInc",
-     "twitter": "https://x.com/ametekinc",
-     "linkedin": "https://www.linkedin.com/company/ametek"
+     "twitter": "https://x.com/ametekinc"
     },
     "amgen": {
      "name": "Amgen",
@@ -4686,7 +4538,10 @@
     },
     "aristanetworks": {
      "name": "Arista Networks",
-     "website": "https://www.arista.com/"
+     "website": "https://www.arista.com/",
+     "facebook": "https://www.facebook.com/AristaNW",
+     "youtube": "https://www.youtube.com/user/AristaNetworks",
+     "linkedin": "https://www.linkedin.com/company/arista-networks-inc"
     },
     "arthurjgallagherco": {
      "name": "Arthur J. Gallagher & Co.",
@@ -4814,7 +4669,6 @@
      "name": "Blackstone Inc.",
      "website": "https://www.blackstone.com/",
      "facebook": "https://www.facebook.com/blackstone",
-     "instagram": "https://www.instagram.com/blackstone",
      "twitter": "https://x.com/blackstone",
      "tiktok": "https://www.tiktok.com/@blackstonepublishing",
      "linkedin": "https://www.linkedin.com/company/blackstonegroup"
@@ -4837,11 +4691,6 @@
      "website": "https://www.boeing.com:443/",
      "youtube": "https://www.youtube.com/channel/UC9IEkprr46ScglWU79HF5qQ",
      "linkedin": "https://www.linkedin.com/company/boeing"
-    },
-    "bookingholdings": {
-     "name": "Booking Holdings",
-     "website": "https://bookingholdings.com/",
-     "linkedin": "https://www.linkedin.com/company/bookingholdings"
     },
     "bostonscientific": {
      "name": "Boston Scientific",
@@ -4919,9 +4768,7 @@
      "name": "Cadence Design Systems",
      "website": "https://www.cadence.com/",
      "facebook": "https://www.facebook.com/CadenceDesign",
-     "twitter": "https://x.com/cadence",
-     "youtube": "https://www.youtube.com/user/CadenceDesign",
-     "linkedin": "https://www.linkedin.com/company/Cadence"
+     "twitter": "https://x.com/cadence"
     },
     "camdenpropertytrust": {
      "name": "Camden Property Trust",
@@ -5149,7 +4996,6 @@
     "coherentcorp": {
      "name": "Coherent Corp.",
      "website": "https://www.coherent.com/",
-     "instagram": "https://www.instagram.com/coherent_corp",
      "twitter": "https://x.com/iiviinc",
      "linkedin": "https://www.linkedin.com/company/coherent-corp"
     },
@@ -5178,9 +5024,7 @@
     "conagrabrands": {
      "name": "Conagra Brands",
      "website": "https://www.conagrabrands.com/",
-     "instagram": "https://www.instagram.com/birdseyevegetables",
-     "youtube": "https://www.youtube.com/@conagra_foodservice",
-     "linkedin": "https://www.linkedin.com/company/conagra-brands"
+     "youtube": "https://www.youtube.com/@conagra_foodservice"
     },
     "conocophillips": {
      "name": "ConocoPhillips",
@@ -5223,7 +5067,7 @@
      "website": "https://www.corpay.com/",
      "facebook": "https://www.facebook.com/corpayinc",
      "twitter": "https://x.com/getcorpay",
-     "youtube": "https://www.youtube.com/@GetCorpay",
+     "youtube": "https://www.youtube.com/@getcorpay",
      "linkedin": "https://www.linkedin.com/company/corpay"
     },
     "corteva": {
@@ -5263,16 +5107,11 @@
     },
     "csxcorporation": {
      "name": "CSX Corporation",
-     "website": "https://www.csx.com/",
-     "facebook": "https://www.facebook.com/OfficialCSX",
-     "instagram": "https://www.instagram.com/OfficialCSX",
-     "twitter": "https://x.com/CSX",
-     "linkedin": "https://www.linkedin.com/company/csx-transportation"
+     "website": "https://www.csx.com/"
     },
     "cummins": {
      "name": "Cummins",
-     "website": "https://www.cummins.com",
-     "linkedin": "https://www.linkedin.com/company/cummins-inc"
+     "website": "https://www.cummins.com"
     },
     "cvshealth": {
      "name": "CVS Health",
@@ -5327,16 +5166,6 @@
      "facebook": "https://www.facebook.com/DellTechDeutschland",
      "twitter": "https://x.com/DellTech",
      "linkedin": "https://www.linkedin.com/company/delltechnologies"
-    },
-    "deltaairlines": {
-     "name": "Delta Air Lines",
-     "website": "https://www.delta.com/",
-     "facebook": "https://www.facebook.com/delta",
-     "instagram": "https://www.instagram.com/delta",
-     "twitter": "https://x.com/Delta",
-     "youtube": "https://www.youtube.com/channel/UCjSrVD08nsyPDCNRjqSV7yA",
-     "tiktok": "https://www.tiktok.com/@delta",
-     "linkedin": "https://www.linkedin.com/company/delta-air-lines"
     },
     "devonenergy": {
      "name": "Devon Energy",
@@ -5463,7 +5292,9 @@
     "edwardslifesciences": {
      "name": "Edwards Lifesciences",
      "website": "http://www.EdwardsLifesciences.com/",
-     "twitter": "https://x.com/EdwardsLifesci"
+     "twitter": "https://x.com/EdwardsLifesci",
+     "youtube": "https://www.youtube.com/user/EdwardsGlobal",
+     "linkedin": "https://www.linkedin.com/company/edwards-lifesciences"
     },
     "electronicarts": {
      "name": "Electronic Arts",
@@ -5526,10 +5357,7 @@
     },
     "equityresidential": {
      "name": "Equity Residential",
-     "wikipedia": "https://en.wikipedia.org/wiki/Vivmark_Residential",
-     "website": "https://www.equityapartments.com/",
-     "facebook": "https://www.facebook.com/equityapartments",
-     "twitter": "https://x.com/equityres"
+     "wikipedia": "https://en.wikipedia.org/wiki/Vivmark_Residential"
     },
     "erieindemnity": {
      "name": "Erie Indemnity",
@@ -5596,7 +5424,7 @@
      "facebook": "https://www.facebook.com/extraspace",
      "instagram": "https://www.instagram.com/extraspace",
      "twitter": "https://x.com/extraspace",
-     "linkedin": "https://www.linkedin.com/company/https://www.linkedin.com/company/extraspace/"
+     "linkedin": "https://www.linkedin.com/company/extraspace"
     },
     "exxonmobil": {
      "name": "ExxonMobil",
@@ -5611,10 +5439,6 @@
      "twitter": "https://x.com/f5",
      "youtube": "https://www.youtube.com/channel/UCygAPH6oWFdZ_MPGASS4gwQ",
      "linkedin": "https://www.linkedin.com/company/f5"
-    },
-    "factset": {
-     "name": "FactSet",
-     "website": "https://www.factset.com:443/"
     },
     "fairisaac": {
      "name": "Fair Isaac",
@@ -5790,11 +5614,10 @@
     },
     "genuinepartscompany": {
      "name": "Genuine Parts Company",
-     "website": "https://www.genpt.com/",
+     "website": "http://www.genpt.com",
      "instagram": "https://www.instagram.com/genuine.parts.company",
      "twitter": "https://x.com/napaknowhow",
-     "youtube": "https://www.youtube.com/@genuinepartscompany2798",
-     "linkedin": "https://www.linkedin.com/company/genuine-parts-company"
+     "youtube": "https://www.youtube.com/@genuinepartscompany2798"
     },
     "gileadsciences": {
      "name": "Gilead Sciences",
@@ -5874,7 +5697,7 @@
     },
     "hormelfoods": {
      "name": "Hormel Foods",
-     "website": "https://www.hormel.com/",
+     "website": "https://www.hormel.com:443/",
      "facebook": "https://www.facebook.com/HormelFoodsCorp",
      "youtube": "https://www.youtube.com/channel/UCoxIAxNie9GVKD2Fq0QLjTw",
      "linkedin": "https://www.linkedin.com/company/hormel-foods"
@@ -6116,7 +5939,7 @@
     },
     "kimberlyclark": {
      "name": "Kimberly-Clark",
-     "website": "https://www.kimberly-clark.com/",
+     "website": "http://www.kimberly-clark.com",
      "facebook": "https://www.facebook.com/KimberlyClarkCorp",
      "instagram": "https://www.instagram.com/kccorp",
      "twitter": "https://x.com/kccorp",
@@ -6145,7 +5968,6 @@
     "klacorporation": {
      "name": "KLA Corporation",
      "website": "https://www.kla.com/",
-     "facebook": "https://www.facebook.com/KLAcorp",
      "twitter": "https://x.com/klacorp",
      "linkedin": "https://www.linkedin.com/company/klacorp"
     },
@@ -6160,7 +5982,8 @@
     "kroger": {
      "name": "Kroger",
      "website": "https://www.kroger.com",
-     "instagram": "https://www.instagram.com/krogerco"
+     "instagram": "https://www.instagram.com/krogerco",
+     "youtube": "https://www.youtube.com/channel/UCjlF9Z_Fz-0siGLYYIIcIYw"
     },
     "l3harris": {
      "name": "L3Harris",
@@ -6221,11 +6044,8 @@
     "livenationentertainment": {
      "name": "Live Nation Entertainment",
      "website": "https://www.livenationentertainment.com/",
-     "facebook": "https://www.facebook.com/LiveNation",
-     "instagram": "https://www.instagram.com/livenation",
      "twitter": "https://x.com/livenationgsa",
-     "youtube": "https://www.youtube.com/channel/UCHyN_VqlbQF8ZGo09oCRwwQ",
-     "linkedin": "https://www.linkedin.com/company/live-nation"
+     "youtube": "https://www.youtube.com/channel/UCHyN_VqlbQF8ZGo09oCRwwQ"
     },
     "lockheedmartin": {
      "name": "Lockheed Martin",
@@ -6310,15 +6130,6 @@
      "youtube": "https://www.youtube.com/channel/UCDy8zqsb1-0qFZqG689fZ3Q",
      "linkedin": "https://www.linkedin.com/company/mastercard"
     },
-    "mccormickcompany": {
-     "name": "McCormick & Company",
-     "website": "https://www.mccormickcorporation.com/",
-     "facebook": "https://www.facebook.com/McCormickSpice",
-     "instagram": "https://www.instagram.com/mccormickspice",
-     "twitter": "https://x.com/McCormickCorp",
-     "youtube": "https://www.youtube.com/channel/UCnB2eTGbUxEuRHtkAx0j71A",
-     "linkedin": "https://www.linkedin.com/company/mccormick"
-    },
     "mcdonalds": {
      "name": "McDonald's",
      "website": "https://www.mcdonalds.com",
@@ -6360,8 +6171,7 @@
     "metlife": {
      "name": "MetLife",
      "website": "https://www.metlife.com",
-     "youtube": "https://www.youtube.com/@metlifekorea",
-     "linkedin": "https://www.linkedin.com/company/metlife"
+     "youtube": "https://www.youtube.com/@metlifekorea"
     },
     "mettlertoledo": {
      "name": "Mettler Toledo",
@@ -6571,11 +6381,6 @@
      "youtube": "https://www.youtube.com/@Nucor_Corporation",
      "linkedin": "https://www.linkedin.com/company/nucor-corporation"
     },
-    "nvidia": {
-     "name": "Nvidia",
-     "website": "https://www.nvidia.com/",
-     "linkedin": "https://www.linkedin.com/company/nvidia"
-    },
     "nvrinc": {
      "name": "NVR, Inc.",
      "website": "https://www.nvrinc.com/",
@@ -6611,7 +6416,9 @@
      "website": "https://www.onsemi.com/",
      "facebook": "https://www.facebook.com/onsemi",
      "instagram": "https://www.instagram.com/onsemi_official",
-     "twitter": "https://x.com/onsemi"
+     "twitter": "https://x.com/onsemi",
+     "youtube": "https://www.youtube.com/user/ONSemiconductor",
+     "linkedin": "https://www.linkedin.com/company/on-semiconductor"
     },
     "oneok": {
      "name": "Oneok",
@@ -6713,14 +6520,6 @@
      "twitter": "https://x.com/pge4me",
      "youtube": "https://www.youtube.com/user/pgevideo",
      "linkedin": "https://www.linkedin.com/company/pacific-gas-and-electric-company"
-    },
-    "philipmorrisinternational": {
-     "name": "Philip Morris International",
-     "website": "https://www.pmi.com/",
-     "facebook": "https://www.facebook.com/InsidePMI",
-     "twitter": "https://x.com/InsidePMI",
-     "youtube": "https://www.youtube.com/channel/UC8Ljkwa0c7Njol3g7LGW2Ww",
-     "linkedin": "https://www.linkedin.com/company/insidepmi"
     },
     "phillips66": {
      "name": "Phillips 66",
@@ -6922,13 +6721,7 @@
     },
     "robinhoodmarkets": {
      "name": "Robinhood Markets",
-     "website": "https://www.robinhood.com",
-     "facebook": "https://www.facebook.com/robinhoodapp",
-     "instagram": "https://www.instagram.com/robinhoodapp",
-     "twitter": "https://x.com/robinhoodapp",
-     "youtube": "https://www.youtube.com/channel/UCY55VHsy1umgvR35gl5bmUw",
-     "tiktok": "https://www.tiktok.com/@robinhoodapp",
-     "linkedin": "https://www.linkedin.com/company/robinhood"
+     "wikipedia": "https://en.wikipedia.org/wiki/Robinhood_(company)"
     },
     "rockwellautomation": {
      "name": "Rockwell Automation",
@@ -6972,7 +6765,6 @@
     },
     "sandisk": {
      "name": "Sandisk",
-     "website": "https://www.sandisk.com/",
      "youtube": "https://www.youtube.com/channel/UCqXoT2w9gl8YNC6JM7t_Xng",
      "linkedin": "https://www.linkedin.com/company/sandisk"
     },
@@ -7002,9 +6794,11 @@
     },
     "sempra": {
      "name": "Sempra",
-     "website": "http://www.sempra.com/",
+     "website": "https://www.sempra.com/",
      "instagram": "https://www.instagram.com/sempraenergy",
-     "twitter": "https://x.com/SempraEnergy"
+     "twitter": "https://x.com/SempraEnergy",
+     "youtube": "https://www.youtube.com/channel/UCoEiXZY70ssYubUVqfpPJhA",
+     "linkedin": "https://www.linkedin.com/company/165918"
     },
     "servicenow": {
      "name": "ServiceNow",
@@ -7108,19 +6902,6 @@
      "youtube": "https://www.youtube.com/channel/UCmOY0v_SbO5ykRxsFlKifRg",
      "linkedin": "https://www.linkedin.com/company/stryker"
     },
-    "supermicro": {
-     "name": "Supermicro",
-     "website": "https://www.supermicro.com/",
-     "twitter": "https://x.com/supermicro_smci",
-     "youtube": "https://www.youtube.com/channel/UCrE6-2q7uNnfkNiMhF4Ok2w"
-    },
-    "synchronyfinancial": {
-     "name": "Synchrony Financial",
-     "website": "https://www.synchronybank.com/",
-     "instagram": "https://www.instagram.com/synchrony",
-     "twitter": "https://x.com/synchrony",
-     "linkedin": "https://www.linkedin.com/company/synchrony-financial"
-    },
     "synopsys": {
      "name": "Synopsys",
      "website": "https://www.synopsys.com/",
@@ -7209,7 +6990,7 @@
     "textron": {
      "name": "Textron",
      "website": "https://www.textron.com/",
-     "facebook": "https://www.facebook.com/photo.php",
+     "facebook": "https://www.facebook.com/251775460288937",
      "linkedin": "https://www.linkedin.com/company/textron"
     },
     "thermofisherscientific": {
@@ -7249,7 +7030,7 @@
     },
     "transdigmgroup": {
      "name": "TransDigm Group",
-     "website": "https://www.transdigm.com/",
+     "website": "http://www.transdigm.com/",
      "linkedin": "https://www.linkedin.com/company/transdigmgrp"
     },
     "trimbleinc": {
@@ -7404,7 +7185,8 @@
     },
     "viatris": {
      "name": "Viatris",
-     "website": "https://www.viatris.com/en",
+     "website": "https://www.viatris.com/",
+     "instagram": "https://www.instagram.com/viatrisinc",
      "twitter": "https://x.com/ViatrisInc",
      "linkedin": "https://www.linkedin.com/company/viatris"
     },
@@ -7588,12 +7370,6 @@
      "name": "FIFA World Cup",
      "youtube": "https://www.youtube.com/channel/UCpcTrCXblq78GZrTUTLWeBw"
     },
-    "uefachampionsleague": {
-     "name": "UEFA Champions League",
-     "instagram": "https://www.instagram.com/championsleague",
-     "twitter": "https://x.com/ChampionsLeague",
-     "tiktok": "https://www.tiktok.com/@championsleague"
-    },
     "icccricketworldcup": {
      "name": "ICC Cricket World Cup",
      "facebook": "https://www.facebook.com/cricketworldcup",
@@ -7651,18 +7427,10 @@
     "stanleycupfinals": {
      "name": "Stanley Cup Finals",
      "wikipedia": "https://en.wikipedia.org/wiki/Stanley_Cup_Final",
-     "facebook": "https://www.facebook.com/NHL",
      "instagram": "https://www.instagram.com/nhl",
      "twitter": "https://x.com/nhl",
      "tiktok": "https://www.tiktok.com/@nhl",
      "twitch": "https://www.twitch.tv/nhl"
-    },
-    "daytona500": {
-     "name": "Daytona 500",
-     "facebook": "https://www.facebook.com/Daytona",
-     "instagram": "https://www.instagram.com/daytona",
-     "twitter": "https://x.com/daytona",
-     "tiktok": "https://www.tiktok.com/@nascar"
     },
     "theopenchampionship": {
      "name": "The Open Championship",
@@ -7800,6 +7568,7 @@
     },
     "therokuchannel": {
      "name": "The Roku Channel",
+     "website": "https://app.roku.com/",
      "youtube": "https://www.youtube.com/channel/UCR4sKQm7_z8IrZ79O7v10ng"
     },
     "slingtv": {
@@ -7946,6 +7715,7 @@
     },
     "audible": {
      "name": "Audible",
+     "wikipedia": "https://en.wikipedia.org/wiki/Audible,_Inc.",
      "twitter": "https://x.com/audible_com",
      "youtube": "https://www.youtube.com/channel/UCRqjvP8KCzc5ayy0W2Gu8QA"
     },
@@ -8005,6 +7775,7 @@
     },
     "caseoh": {
      "name": "caseoh_",
+     "wikipedia": "https://en.wikipedia.org/wiki/Case_Dylan_Baker",
      "website": "https://caseohgames.com/",
      "instagram": "https://www.instagram.com/caseoh_games",
      "twitter": "https://x.com/CaseOh__",
@@ -8116,16 +7887,21 @@
      "youtube": "https://www.youtube.com/channel/UCve3ohcLCBO5uFoQcFGZMPQ",
      "tiktok": "https://www.tiktok.com/@busterenko_"
     },
-    "gonvl": {
-     "name": "gon_vl",
-     "instagram": "https://www.instagram.com/gon_vl",
-     "twitter": "https://x.com/gonsan_vl",
-     "youtube": "https://www.youtube.com/channel/UCEeEFug3M-aQ62H8LOQt-YQ"
+    "alanzoka": {
+     "name": "alanzoka",
+     "wikipedia": "https://en.wikipedia.org/wiki/Alanzoka"
     },
     "fanum": {
      "name": "Fanum",
      "instagram": "https://www.instagram.com/elfanum",
      "youtube": "https://www.youtube.com/@fanumlive"
+    },
+    "cinna": {
+     "name": "Cinna",
+     "instagram": "https://www.instagram.com/cinnabrit",
+     "twitter": "https://x.com/cinnabrit",
+     "youtube": "https://www.youtube.com/@Cinnabrit",
+     "tiktok": "https://www.tiktok.com/@cinnabrit"
     },
     "ludwig": {
      "name": "Ludwig",
@@ -8146,6 +7922,10 @@
      "instagram": "https://www.instagram.com/callmeagentzero",
      "twitter": "https://x.com/CallMeAgent00",
      "tiktok": "https://www.tiktok.com/@callmeagentzero"
+    },
+    "peereira7": {
+     "name": "Peereira7",
+     "youtube": "https://www.youtube.com/channel/UCOBtOqxsioUI-fFykO2I4BQ"
     },
     "joebartolozzi": {
      "name": "Joe_Bartolozzi",
@@ -8363,9 +8143,7 @@
     "devacurl": {
      "name": "DevaCurl",
      "wikipedia": "https://en.wikipedia.org/wiki/DevaCurl",
-     "website": "https://www.devacurl.com/",
-     "youtube": "https://www.youtube.com/user/DevaCurl",
-     "linkedin": "https://www.linkedin.com/company/devacurl"
+     "website": "https://www.devacurl.com/"
     },
     "drsquatch": {
      "name": "Dr. Squatch",
@@ -8421,10 +8199,8 @@
      "name": "Garnier",
      "wikipedia": "https://en.wikipedia.org/wiki/Garnier",
      "website": "https://www.garnierusa.com/",
-     "facebook": "https://www.facebook.com/garnierusa",
-     "instagram": "https://www.instagram.com/garnierusa",
      "twitter": "https://x.com/garnierUSA",
-     "youtube": "https://www.youtube.com/user/GarnierUSA"
+     "youtube": "https://www.youtube.com/channel/UCsLeTR4lcYNaZvZlla6jFhQ"
     },
     "givenchy": {
      "name": "Givenchy",
@@ -8433,14 +8209,6 @@
      "instagram": "https://www.instagram.com/givenchyofficial",
      "youtube": "https://www.youtube.com/channel/UCkR08W1bdCAuqFuuGzX9MOw",
      "linkedin": "https://www.linkedin.com/company/givenchy"
-    },
-    "glamnetic": {
-     "name": "Glamnetic",
-     "wikipedia": "https://en.wikipedia.org/wiki/Glamnetic"
-    },
-    "glamneticxfanaticsnail": {
-     "name": "Glamnetic x Fanatics Nail",
-     "wikipedia": "https://en.wikipedia.org/wiki/Glamnetic"
     },
     "goop": {
      "name": "goop",
@@ -8498,10 +8266,7 @@
     },
     "loccitane": {
      "name": "L'Occitane",
-     "wikipedia": "https://en.wikipedia.org/wiki/L'Occitane_en_Provence",
-     "website": "https://www.loccitane.com",
-     "facebook": "https://www.facebook.com/loccitaneusa",
-     "twitter": "https://x.com/loccitaneusa"
+     "wikipedia": "https://en.wikipedia.org/wiki/L'Occitane_en_Provence"
     },
     "loral": {
      "name": "L'Oréal",
@@ -8606,6 +8371,7 @@
      "facebook": "https://www.facebook.com/MorpheBrushesCosmetics",
      "instagram": "https://www.instagram.com/morphebrushes",
      "twitter": "https://x.com/morphebrushes",
+     "youtube": "https://www.youtube.com/channel/UC2xzcSVv3Tculr8Znpzc5Rg",
      "tiktok": "https://www.tiktok.com/@morpheofficial",
      "linkedin": "https://www.linkedin.com/company/morphe-brushes"
     },
@@ -8621,8 +8387,7 @@
      "name": "Nature's Bounty",
      "wikipedia": "https://en.wikipedia.org/wiki/The_Bountiful_Company",
      "website": "https://www.bountifulcompany.com/",
-     "facebook": "https://www.facebook.com/NaturesBountyUK",
-     "linkedin": "https://www.linkedin.com/company/nestle-health-science"
+     "facebook": "https://www.facebook.com/NaturesBountyUK"
     },
     "nealsyardremedies": {
      "name": "Neal's Yard Remedies",
@@ -8793,10 +8558,7 @@
     },
     "t3": {
      "name": "T3",
-     "wikipedia": "https://en.wikipedia.org/wiki/T3_(company)",
-     "website": "http://www.t-3.com/",
-     "instagram": "https://www.instagram.com/materialgrowth",
-     "linkedin": "https://www.linkedin.com/company/materialgrowth"
+     "wikipedia": "https://en.wikipedia.org/wiki/T3_(company)"
     },
     "tangleteezer": {
      "name": "Tangle Teezer",
@@ -8880,6 +8642,10 @@
      "website": "https://www.callofduty.com/",
      "youtube": "https://www.youtube.com/channel/UC9YydG57epLqxA9cTzZXSeQ"
     },
+    "grandtheftauto": {
+     "name": "Grand Theft Auto",
+     "website": "https://www.rockstargames.com/games?franchise=grand-theft-auto"
+    },
     "easportsfcfifa": {
      "name": "EA Sports FC (FIFA)",
      "website": "https://www.ea.com/games/ea-sports-fc"
@@ -8926,11 +8692,6 @@
      "name": "Battlefield",
      "website": "https://www.ea.com/games/battlefield",
      "youtube": "https://www.youtube.com/channel/UCvNBXWGykQrWb7kPAn5eLUQ"
-    },
-    "maddennfl": {
-     "name": "Madden NFL",
-     "twitter": "https://x.com/EAMaddenNFL",
-     "twitch": "https://www.twitch.tv/eamaddennfl"
     },
     "sonicthehedgehog": {
      "name": "Sonic the Hedgehog",
@@ -9124,15 +8885,11 @@
      "instagram": "https://www.instagram.com/nintendoamerica",
      "twitter": "https://x.com/NintendoAmerica"
     },
-    "nintendogamecube": {
-     "name": "Nintendo GameCube",
-     "website": "https://www.nintendo.co.jp/ngc/index.html"
-    },
     "playstationps1": {
      "name": "PlayStation (PS1)",
      "website": "https://playstation.com",
      "facebook": "https://www.facebook.com/PlayStationJapan",
-     "instagram": "https://www.instagram.com/playstation",
+     "instagram": "https://www.instagram.com/PlayStation",
      "twitter": "https://x.com/PlayStation",
      "youtube": "https://www.youtube.com/channel/UCuxCfwN3SbOX2LR2sG-MoLw"
     },
@@ -9146,10 +8903,6 @@
      "name": "PlayStation Portable",
      "website": "http://www.fr.PlayStation.com/psp",
      "facebook": "https://www.facebook.com/PlayStationJapan"
-    },
-    "playstationvita": {
-     "name": "PlayStation Vita",
-     "website": "https://www.playstation.com/en-us/ps5/games/"
     },
     "xbox": {
      "name": "Xbox",
@@ -9187,6 +8940,7 @@
     "sonyinteractiveentertainment": {
      "name": "Sony Interactive Entertainment",
      "facebook": "https://www.facebook.com/playstation",
+     "instagram": "https://www.instagram.com/PlayStation",
      "twitter": "https://x.com/PlayStation",
      "youtube": "https://www.youtube.com/user/playstation"
     },
@@ -9212,11 +8966,6 @@
      "facebook": "https://www.facebook.com/activision.blizzard.atvi",
      "twitter": "https://x.com/ATVI_AB",
      "linkedin": "https://www.linkedin.com/company/activision-blizzard"
-    },
-    "ubisoft": {
-     "name": "Ubisoft",
-     "linkedin": "https://www.linkedin.com/company/ubisoft",
-     "twitch": "https://www.twitch.tv/ubisoft"
     },
     "taketwointeractive": {
      "name": "Take-Two Interactive",
@@ -9279,7 +9028,6 @@
     },
     "warnerbrosgames": {
      "name": "Warner Bros. Games",
-     "website": "https://warnerbrosgames.com/",
      "facebook": "https://www.facebook.com/wbgames",
      "instagram": "https://www.instagram.com/wbgames",
      "twitter": "https://x.com/WBGames",
@@ -9423,7 +9171,8 @@
     },
     "connecticutsun": {
      "name": "Connecticut Sun",
-     "linkedin": "https://www.linkedin.com/company/connecticutsun"
+     "website": "https://www.wnba.com/",
+     "youtube": "https://www.youtube.com/user/wnba"
     },
     "chicagosky": {
      "name": "Chicago Sky",
